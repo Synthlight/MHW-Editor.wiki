@@ -6,7 +6,7 @@ This editor works by allowing you to open files found in the MHW chunk and make 
 
 Supported formats:
 * Weapons (.wp_dat/_g)
-* Armor (.am_dat) 
+* [[Armor (.am_dat)|Armor Data]]
 * Gems (.sgpa)
 * Items (.itm)
 * Coatings (.bbtbl)
@@ -23,7 +23,7 @@ Supported formats:
 * Upgrade Paths & Costs (.eq_cus)
 * Plant Item (.plit)
 * Plant Fertilizer (.plfe)
-* Palico Armors (.oam_dat)
+* [[Palico Armors (.oam_dat)|Armor Data]]
 * Palico Weapons (.owp_dat)
 * Decoration Lottery (.diot)
 * Decoration Grade Lottery (.dglt)
