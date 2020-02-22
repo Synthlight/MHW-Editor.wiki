@@ -1,4 +1,6 @@
-## shell_table.shl_tbl
+- shell_table.shl_tbl
+
+***
 
 The values in the shell table are foreign keys referencing the rows in `gunner_reload.gun_rd` (reload) & `gunner_shoot.gun_sd` (recoil).
 
