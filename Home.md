@@ -45,13 +45,13 @@ Type | File Name
 [[Weapon Data]] | .wp_dat/_g
 
 Supported but mostly unknown:
-.arm_up
-.swer
-.swpc
-.swpi
-.swpn
-.trdr
-.trsr
+- .arm_up
+- .swer
+- .swpc
+- .swpi
+- .swpn
+- .trdr
+- .trsr
 
 To edit a file, you must first locate your chunk files and unchunk it. You can do so with [JodoZT's MHW Nochunk tool](https://www.nexusmods.com/monsterhunterworld/mods/411). This will give you access to the specific file types noted above. You can then run the editor and open the file. After you have made changes, you either need to create or copy the file path and place it in your NativePC folder. The altered file will not function if not placed in the correct file path(case-sensitive).
 
