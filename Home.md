@@ -49,3 +49,9 @@ To edit a file, you must first locate your chunk files and unchunk it. You can d
 3. Making changes can cause certain features to stop functioning or functioning correctly. If this happens you can either revert your changes or delete your altered file and start over. I suggest you keep an unaltered copy of the unchunked file around, just in case.
 4. Using older files after a MHW update can and will cause issues with your game. They need to be replaced whenever a new version is added to the chunks.
 5. Use common sense when altering files. Consider how your changes might effect other players. If you're doing something that might ruin their experience, **DO NOT** use these changes in multiplayer. A majority of players do not want to see you one shot a monster.
+
+## Roadmap
+This is more of a personal wishlist of things I may or may not add in the future.  
+This is not set in stone.
+
+- Support for all param files in `common/pl`.
