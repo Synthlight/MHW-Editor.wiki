@@ -37,7 +37,7 @@ Type | File Name
 [[Sharpness]] | .kire
 [[Shell Table]] | .shl_tbl
 [[Skill Data]] (`Is Set Bonus` & `Icon Color`) | .skl_pt_dat
-[[Skill Data]] | .skl_dat
+[[Skill Data]] (Skill Parameters) | .skl_dat
 [[Upgrade Paths & Costs]] | .eq_cus
 [[Weapon Abilities]] | .wep_wsd/wep_wsl/wep_glan/wep_saxe
 [[Weapon Data]] | .wp_dat/_g
