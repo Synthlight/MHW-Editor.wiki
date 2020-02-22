@@ -17,7 +17,7 @@ Type | File Name
 [[Crafting Material Costs]] | .eq_crt
 [[Decoration Grade Lottery]] | .dglt
 [[Decoration Lottery]] | .diot
-[[Default Item Lists (For New Game)]] | .itlist
+[[Default Item Lists]] (For New Game) | .itlist
 [[Gems]] | .sgpa
 [[HH Music Skills/Notes]] | .msk
 [[Item Crafting Table]] | .imk
@@ -26,7 +26,7 @@ Type | File Name
 [[Mantles]] | .ask
 [[Melder Exchange]] | .mkex
 [[Melder Item]] | .mkit
-[[Monster Carve/Cap/Kill/Shiny Drops/Etc]] | .itlot
+[[Monster Drops]] (Carve/Cap/Kill/Shiny/Etc) | .itlot
 [[Palico Armors]] | .oam_dat
 [[Palico Weapons]] | .owp_dat
 [[Plant Fertilizer]] | .plfe
