@@ -1,5 +1,4 @@
 - armor.am_dat
-- otomoArmor.oam_dat
 
 ***
 
