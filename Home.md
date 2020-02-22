@@ -4,6 +4,8 @@ This editor works by allowing you to open files found in the MHW chunk and make 
 
 **[Microsoft. NET Framework 4.7.2](https://dotnet.microsoft.com/download/dotnet-framework/net472) is required to run the editor.** 
 
+For exiting en masse, or importing/exporting, use the [[JSON saving/loading feature|Json Import and Export]].
+
 Supported formats:
 
 Type | File Name
