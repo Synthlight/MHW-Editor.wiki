@@ -13,7 +13,7 @@ Type | File Name
 [[Armor Data]] | .am_dat
 [[Augment Custom Parts]] | .cus_pa, .cus_par
 [[Augment Material Costs]] | .new_lbr
-[[Augment Slot & Research Cost]] | .new_lb
+[[Augment Slot and Research Cost]] | .new_lb
 [[Bounties]] | .odr
 [[Coatings]] | .bbtbl
 [[Crafting Material Costs]] | .eq_crt
