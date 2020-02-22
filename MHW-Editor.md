@@ -1,5 +1,3 @@
-# MHW Editor
-
 This editor works by allowing you to open files found in the MHW chunk and make changes to them.
 
 **You can download the editor from [Github](https://github.com/Synthlight/MHW-Editor/releases) or [Nexus](https://www.nexusmods.com/monsterhunterworld/mods/2068).**
