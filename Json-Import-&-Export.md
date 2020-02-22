@@ -57,7 +57,7 @@ Inside the ID entry, it's just a list of "column ID" : "value".
 You can set '*' as any row ID and it will apply to all rows.
 
 Wildcard example:
-``
+```
 {
   "targetFile": "weapon.eq_cus",
   "changes": {
@@ -66,7 +66,7 @@ Wildcard example:
     }
   }
 }
-``
+```
 
 Wildcard matches will be used as a fallback if no direct matches are found.  
 This mean you can mix targeted IDs for specific rows, and a wildcard for any unmatched row.
