@@ -5,41 +5,51 @@ This editor works by allowing you to open files found in the MHW chunk and make 
 **[Microsoft. NET Framework 4.7.2](https://dotnet.microsoft.com/download/dotnet-framework/net472) is required to run the editor.** 
 
 Supported formats:
-* Weapons (.wp_dat/_g)
-* [[Armor (.am_dat)|Armor Data]]
-* Gems (.sgpa)
-* Items (.itm)
-* Coatings (.bbtbl)
-* Sharpness (.kire)
-* Skill Data (.skl_dat)
-* Shell Table (.shl_tbl)
-* Augment Material Costs (.new_lbr)
-* Augment Slot & Research Cost (.new_lb)
-* .wep_wsd/wep_wsl/wep_glan/wep_saxe
-* .skl_pt_dat
-* .arm_up (Mostly Unknown)
-* Mantles (.ask)
-* Crafting Material Costs (.eq_crt)
-* Upgrade Paths & Costs (.eq_cus)
-* Plant Item (.plit)
-* Plant Fertilizer (.plfe)
-* [[Palico Armors (.oam_dat)|Armor Data]]
-* Palico Weapons (.owp_dat)
-* Decoration Lottery (.diot)
-* Decoration Grade Lottery (.dglt)
-* HH Music Skills/Notes (.msk)
-* Melder Exchange (.mkex)
-* Melder Item (.mkit)
-* Kinsect (.rod_inse)
-* Augment Custom Parts (.cus_pa, .cus_par)
-* Reload Mod Table (.gun_rd)
-* Recoil Mod Table (.gun_sd)
-* Item Crafting Table (.imk)
-* Default (New Game) Item Lists (.itlist)
-* .swer, .swpc, .swpi, .swpn, .trdr, & .trsr support. (Mostly unknown)
-* Quest Rewards (.rem)
-* Bounties (.odr)
-* Monster carve/cap/kill/shiny drops/etc (.itlot)
+
+Type | File Name
+--- | ---
+[[Armor Data]] | .am_dat
+[[Augment Custom Parts]] | .cus_pa, .cus_par
+[[Augment Material Costs]] | .new_lbr
+[[Augment Slot & Research Cost]] | .new_lb
+[[Bounties]] | .odr
+[[Coatings]] | .bbtbl
+[[Crafting Material Costs]] | .eq_crt
+[[Decoration Grade Lottery]] | .dglt
+[[Decoration Lottery]] | .diot
+[[Default Item Lists (For New Game)]] | .itlist
+[[Gems]] | .sgpa
+[[HH Music Skills/Notes]] | .msk
+[[Item Crafting Table]] | .imk
+[[Items]] | .itm
+[[Kinsect]] | .rod_inse
+[[Mantles]] | .ask
+[[Melder Exchange]] | .mkex
+[[Melder Item]] | .mkit
+[[Monster Carve/Cap/Kill/Shiny Drops/Etc]] | .itlot
+[[Palico Armors]] | .oam_dat
+[[Palico Weapons]] | .owp_dat
+[[Plant Fertilizer]] | .plfe
+[[Plant Item]] | .plit
+[[Quest Rewards]] | .rem
+[[Recoil Mod Table]] | .gun_sd
+[[Reload Mod Table]] | .gun_rd
+[[Sharpness]] | .kire
+[[Shell Table]] | .shl_tbl
+[[Skill Data]] (`Is Set Bonus` & `Icon Color`) | .skl_pt_dat
+[[Skill Data]] | .skl_dat
+[[Upgrade Paths & Costs]] | .eq_cus
+[[Weapon Abilities]] | .wep_wsd/wep_wsl/wep_glan/wep_saxe
+[[Weapon Data]] | .wp_dat/_g
+
+Supported but mostly unknown:
+.arm_up
+.swer
+.swpc
+.swpi
+.swpn
+.trdr
+.trsr
 
 To edit a file, you must first locate your chunk files and unchunk it. You can do so with [JodoZT's MHW Nochunk tool](https://www.nexusmods.com/monsterhunterworld/mods/411). This will give you access to the specific file types noted above. You can then run the editor and open the file. After you have made changes, you either need to create or copy the file path and place it in your NativePC folder. The altered file will not function if not placed in the correct file path(case-sensitive).
 
