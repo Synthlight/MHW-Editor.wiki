@@ -1,4 +1,4 @@
-- ### [shell_table.shl_tbl](../../blob/master/Structs/MHW_Editor/Weapons/ShellTable.cs)
+- ### [shell_table.shl_tbl](../blob/master/Structs/MHW_Editor/Weapons/ShellTable.cs)
 
 ***
 
