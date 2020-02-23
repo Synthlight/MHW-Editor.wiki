@@ -6,6 +6,12 @@
 `skill_data.skl_dat` holds parameter info for each skill and level.<br>
 `skill_point_data.skl_pt_dat` denotes which skills are set bonuses, and their icon colors.
 
+Parameter info is usually a percent modifier to something.<br>
+- `Tool Specialist` `Param 5` is a percent modifier on time. `100` results in no change. `1` reduces the cooldown to 1% original speed (99% faster).
+
+And sometimes it's just a level number directly.
+- `Artillery` `Param 5` simply goes 1/2/3/4/5, for the game to determine which level to use. You can change Artillery 1 to level 5, but you can't really alter the effect each level has.
+
 Using Set Bonuses as Normal Skills
 ---
 
