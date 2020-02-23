@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Json Import and Export]]
+- [[Json Import/Export|Json Import and Export]]
 
 <details>
   <summary>File Types</summary>
