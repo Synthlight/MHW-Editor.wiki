@@ -19,9 +19,9 @@ Supported Formats
 Type | File Name
 --- | ---
 [[Armor Data]] | .am_dat
-[[Augment Custom Parts]] | .cus_pa, .cus_par
-[[Augment Material Costs]] | .new_lbr
-[[Augment Slot and Research Cost]] | .new_lb
+[[Augment Costs]] (HR) | .lbm_base, .lbm_skill
+[[Augment Costs]] (MR) | .new_lb, .new_lbr
+[[Augment Custom Parts]] (MR) | .cus_pa, .cus_par
 [[Bounties]] | .odr
 [[Coatings]] | .bbtbl
 [[Crafting Material Costs]] | .eq_crt
