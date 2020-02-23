@@ -6,7 +6,15 @@ This editor works by allowing you to open files found in the MHW chunk and make 
 
 For exiting en masse, or importing/exporting, use the [[JSON saving/loading feature|Json Import and Export]].
 
-Supported formats:
+ToC
+---
+
+- [Supported Formats](#Supported%20Formats)
+- [Instructions](#Instructions)
+- [Roadmap](#Roadmap)
+
+Supported Formats
+---
 
 Type | File Name
 --- | ---
@@ -53,6 +61,9 @@ Supported but mostly unknown:
 - .trdr
 - .trsr
 
+Instructions
+---
+
 To edit a file, you must first locate your chunk files and unchunk it. You can do so with [JodoZT's MHW Nochunk tool](https://www.nexusmods.com/monsterhunterworld/mods/411). This will give you access to the specific file types noted above. You can then run the editor and open the file. After you have made changes, you either need to create or copy the file path and place it in your NativePC folder. The altered file will not function if not placed in the correct file path(case-sensitive).
 
 **There are some simple things to note when attempting to edit files.**
@@ -62,7 +73,9 @@ To edit a file, you must first locate your chunk files and unchunk it. You can d
 4. Using older files after a MHW update can and will cause issues with your game. They need to be replaced whenever a new version is added to the chunks.
 5. Use common sense when altering files. Consider how your changes might effect other players. If you're doing something that might ruin their experience, **DO NOT** use these changes in multiplayer. A majority of players do not want to see you one shot a monster.
 
-## Roadmap
+Roadmap
+---
+
 This is more of a personal wishlist of things I may or may not add in the future.  
 This is not set in stone.
 
