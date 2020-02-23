@@ -12,6 +12,9 @@ Parameter info is usually a percent modifier to something.<br>
 And sometimes it's just a level number directly.
 - `Artillery` `Param 5` simply goes 1/2/3/4/5, for the game to determine which level to use. You can change Artillery 1 to level 5, but you can't really alter the effect each level has.
 
+The `Unlock Skills` denote which skill is needed to unlock that level. ("Secret" skill levels in-game.)<br>
+You can remove the unlock requirement thus granting you complete access to all the skill levels without needing the "Secret" skill.
+
 Using Set Bonuses as Normal Skills
 ---
 
