@@ -13,11 +13,11 @@ If you just try to use the skill as is the game gas a good chance of of just cra
 **The game does not like it when you use a set skill as regular, or vice versa!**<br>
 You must **FIRST** change the skill point data file to change whether the skill is a set bonus or not. You may also need to remove/replace the skill referenced in armors/gems to make sure it's used as a set or regular skill. Skipping that may result in crashes.
 
-To use a set skill as a regular skill:
+### To use a set skill as a regular skill:
 - Uncheck the `Is Set Bonus` box on `skill_point_data.skl_pt_dat` for the skill in question.
 - Edit [[armor.am_dat|Armor Data]] and remove/change armor pieces using the target skill as a set bonus. (If you don't, viewing one of those pieces may result in a crash.)
 - Now you can use the set skill as a regular skill.
 
-It does cause some minor odd bugs in the game however:
+### It does cause some minor odd bugs in the game however:
 - It shows that you've unlocked the skill, but you still require the pieces needed to activate it. (ie, if you uncheck Teostra's Technique as a set-bonus, the game will show it "unlocked" with 1 Teostra armor part, but you'll still need 3 to get Master's Touch.)
 - Skills like True Spare Shot will show up as "Nargacuga Essence has activated" instead if you uncheck that as set-bonus.
