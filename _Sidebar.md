@@ -4,6 +4,8 @@
 <br>
 
 File Types
+---
+
   - [[Armor Data]]
   - [[Shell Table]]
   - [[Skill Data]]
