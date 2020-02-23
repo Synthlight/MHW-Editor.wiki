@@ -6,5 +6,6 @@
 
   - [[Armor Data]]
   - [[Shell Table]]
+  - [[Skill Data]]
   - [[Weapon Data]]
 </details>
