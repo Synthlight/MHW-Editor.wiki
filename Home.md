@@ -31,6 +31,7 @@ Type | File Name
 [[Gems]] | .sgpa
 [[HH Music Skills/Notes]] | .msk
 [[Item Crafting Table]] | .imk
+[[Item Deliveries]] | .stmp
 [[Items]] | .itm
 [[Kinsect]] | .rod_inse
 [[Mantles]] | .ask
