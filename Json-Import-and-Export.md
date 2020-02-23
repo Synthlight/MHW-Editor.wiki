@@ -12,7 +12,7 @@ This system is designed to be safe to use between game update versions. The goal
 This still hasn't been completely tested across game updates since we haven't had one since it's release, it may have a few hiccups in it.
 
 A json file looks like this:
-```
+```json
 {
   "targetFile": "armor.am_dat",
   "changes": {
@@ -57,7 +57,7 @@ Inside the ID entry, it's just a list of "column ID" : "value".
 You can set '*' as any row ID and it will apply to all rows.
 
 Wildcard example:
-```
+```json
 {
   "targetFile": "weapon.eq_cus",
   "changes": {
