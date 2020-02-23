@@ -9,7 +9,7 @@ For exiting en masse, or importing/exporting, use the [[JSON saving/loading feat
 ToC
 ---
 
-- [Supported Formats](#Supported%20Formats)
+- [Supported Formats](#Supported-Formats)
 - [Instructions](#Instructions)
 - [Roadmap](#Roadmap)
 
