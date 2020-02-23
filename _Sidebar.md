@@ -1,9 +1,10 @@
-[[Home]]  
+[[Home]]<br>
 [[Json Import and Export]]
+***
+<details>
+  <summary>File Types</summary>
 
-<hr>
-
-File Data  
-[[Armor Data]]  
-[[Shell Table]]  
-[[Weapon Data]]
+  - [[Armor Data]]
+  - [[Shell Table]]
+  - [[Weapon Data]]
+</details>
