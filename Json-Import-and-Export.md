@@ -47,7 +47,7 @@ A json file looks like this:
 ```
 
 This, when loaded, makes a few simple changes to some specific armors. There are a few fields used as the ID for armor since it has no distinct unchanging ID.  
-If you wish to manually alter the file you can find [struct/column definitions here](https://github.com/Synthlight/MHW-Editor/tree/master/Structs/MHW_Editor).  
+If you wish to manually alter the file you can find [struct/column definitions here](../tree/master/Structs/MHW_Editor).  
 Each struct also has a comment indicating which fields are used for the ID.
 
 `4|Low_Rank|Regular|Head` is an example of ID for armor.  
