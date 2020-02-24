@@ -1,6 +1,6 @@
 This editor works by allowing you to open files found in the MHW chunk and make changes to them.
 
-**You can download the editor from [Github](https://github.com/Synthlight/MHW-Editor/releases) or [Nexus](https://www.nexusmods.com/monsterhunterworld/mods/2068).**
+**You can download the editor from [Github](../releases) or [Nexus](https://www.nexusmods.com/monsterhunterworld/mods/2068).**
 
 **[Microsoft. NET Framework 4.7.2](https://dotnet.microsoft.com/download/dotnet-framework/net472) is required to run the editor.** 
 
