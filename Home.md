@@ -77,6 +77,15 @@ To edit a file, you must first locate your chunk files and unchunk it. You can d
 4. Using older files after a MHW update can and will cause issues with your game. They need to be replaced whenever a new version is added to the chunks.
 5. Use common sense when altering files. Consider how your changes might effect other players. If you're doing something that might ruin their experience, **DO NOT** use these changes in multiplayer. A majority of players do not want to see you one shot a monster.
 
+Command Line Params
+---
+
+1.17 now includes two commands:
+- `-decrypt inFile outFile {key}`
+- `-encrypt inFile outFile {key}`
+
+Key is optional if the type is known.
+
 Roadmap
 ---
 
