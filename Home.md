@@ -40,6 +40,8 @@ Type | File Name
 [[Monster Drops]] (Carve/Cap/Kill/Shiny/Etc) | .itlot
 [[Palico Armors]] | .oam_dat
 [[Palico Weapons]] | .owp_dat
+[[PL Player Param]] | .plp
+[[PL Item Param]] | .plip
 [[Plant Fertilizer]] | .plfe
 [[Plant Item]] | .plit
 [[Quest Rewards]] | .rem
@@ -55,6 +57,7 @@ Type | File Name
 
 Supported but mostly unknown:
 - .arm_up
+- .emst
 - .swer
 - .swpc
 - .swpi
