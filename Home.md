@@ -11,6 +11,7 @@ ToC
 
 - [Supported Formats](#Supported-Formats)
 - [Instructions](#Instructions)
+- [Command Line Params](#Command-Line-Params)
 - [Roadmap](#Roadmap)
 
 Supported Formats
