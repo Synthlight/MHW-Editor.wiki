@@ -14,4 +14,4 @@
 12. Cluster Recoil +3
 13. Rapid +4(Sticky)
 
-**Altering this file allows you to change how each recoil changes when you add recoil customization mods to your bowgun.**
+**Altering this file allows you to change how each specific recoil might decrease when you add recoil customization mods to your bowgun.**
