@@ -85,7 +85,7 @@ Command Line Params
 - `-decrypt inFile outFile {key}`
 - `-encrypt inFile outFile {key}`
 
-Key is optional if the type is known.
+Key is optional if the type is known. (Known keys and their file associations are [here](../blob/master/MHW-Template/EncryptionKeys.cs).)
 
 Roadmap
 ---
