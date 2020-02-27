@@ -7,5 +7,7 @@ File Types
 
   - [[Armor Data]]
   - [[Shell Table]]
+    - [[Recoil Mod Table]]
+    - [[Reload Mod Table]]
   - [[Skill Data]]
   - [[Weapon Data]]
