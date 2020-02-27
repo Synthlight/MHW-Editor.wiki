@@ -1,3 +1,7 @@
+- ### [gunner_reload.gun_rd](../blob/master/Structs/MHW_Editor/Weapons/GunnerReload.cs)
+
+***
+
 **This file contains all 20 different reloads. It uses the 4 numbers listed below as reference for each of the reload types.**
 
 0. Fast
