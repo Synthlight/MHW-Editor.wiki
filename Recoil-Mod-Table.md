@@ -1,3 +1,7 @@
+- ### [gunner_shoot.gun_sd](../blob/master/Structs/MHW_Editor/Weapons/GunnerShoot.cs)
+
+***
+
 **This file contains all 36 different recoils. It uses the 13 numbers listed below as reference for each of the recoil types.**
 
 0. Normal +1
