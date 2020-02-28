@@ -9,4 +9,4 @@
 2. Slow 
 3. Very Slow
 
-**Altering this file allows you to change how each specific reload might decrease when you add reload customization mods to your bowgun.**
+**Altering this file allows you to change how each specific reload behaves when reload mods are added to the bowgun.**
