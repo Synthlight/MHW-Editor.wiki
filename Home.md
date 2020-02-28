@@ -34,17 +34,19 @@ Type | File Name
 [[Item Crafting Table]] | .imk
 [[Item Deliveries]] | .stmp
 [[Items]] | .itm
+[[Item Params]] | .plip
 [[Kinsect]] | .rod_inse
 [[Mantles]] | .ask
+[[Mantle Params]] | .asp
 [[Melder Exchange]] | .mkex
 [[Melder Item]] | .mkit
 [[Monster Drops]] (Carve/Cap/Kill/Shiny/Etc) | .itlot
+[[Monster Rage Params]] | .dtt_agr
 [[Palico Armors]] | .oam_dat
 [[Palico Weapons]] | .owp_dat
-[[PL Player Param]] | .plp
-[[PL Item Param]] | .plip
 [[Plant Fertilizer]] | .plfe
 [[Plant Item]] | .plit
+[[Player Params]] | .plp
 [[Quest Rewards]] | .rem
 [[Recoil Mod Table]] | .gun_sd
 [[Reload Mod Table]] | .gun_rd
@@ -52,6 +54,7 @@ Type | File Name
 [[Shell Table]] | .shl_tbl
 [[Skill Data]] (`Is Set Bonus` & `Icon Color`) | .skl_pt_dat
 [[Skill Data]] (Skill Parameters) | .skl_dat
+[[Skill Params]] (More Skill Parameters) | .plsp
 [[Upgrade Paths & Costs]] | .eq_cus
 [[Weapon Abilities]] | .wep_(wsd/wsl/glan/saxe)
 [[Weapon Data]] | .wp_dat/_g
