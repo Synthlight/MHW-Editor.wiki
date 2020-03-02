@@ -29,6 +29,7 @@ Type | File Name
 [[Decoration Grade Lottery]] | .dglt
 [[Decoration Lottery]] | .diot
 [[Default Item Lists]] (For New Game) | .itlist
+[[Endemic Size Definition]] (NOT Spawn Rules) | .ransz
 [[Gems]] | .sgpa
 [[HH Music Skills/Notes]] | .msk
 [[Item Crafting Table]] | .imk
