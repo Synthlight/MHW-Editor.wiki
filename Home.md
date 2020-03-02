@@ -84,11 +84,11 @@ To edit a file, you must first locate your chunk files and unchunk it. You can d
 Command Line Params
 ---
 
-1.17 now includes two commands:
 - `-decrypt inFile outFile {key}`
 - `-encrypt inFile outFile {key}`
-
-Key is optional if the type is known. (Known keys and their file associations are [here](../blob/master/MHW-Template/EncryptionKeys.cs).)
+  - Key is optional if the type is known. (Known keys and their file associations are [here](../blob/master/MHW-Template/EncryptionKeys.cs).)
+- `-unlock`
+  - This unlocks most read-only fields the editor locks for json purposes. Beware that using these unlocked fields *will* cause problems with json export, since you are editing a field used to identify the row.
 
 Roadmap
 ---
