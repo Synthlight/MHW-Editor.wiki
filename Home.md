@@ -32,6 +32,7 @@ Type | File Name
 [[Endemic Size Definition]] (NOT Spawn Rules) | .ransz
 [[Gems]] | .sgpa
 [[HH Music Skills/Notes]] | .msk
+[[HH Music Skills/Params]] | .mske
 [[Item Crafting Table]] | .imk
 [[Item Deliveries]] | .stmp
 [[Items]] | .itm
