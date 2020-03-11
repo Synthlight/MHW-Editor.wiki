@@ -92,6 +92,15 @@ Command Line Params
   - Key is optional if the type is known. (Known keys and their file associations are [here](../blob/master/MHW-Template/EncryptionKeys.cs).)
 - `-unlock`
   - This unlocks most read-only fields the editor locks for json purposes. Beware that using these unlocked fields *will* cause problems with json export, since you are editing a field used to identify the row.
+- `-showAll`
+  - By default, all non name/move fields are hidden from `.col` files. This is<br>
+A: To improve performance.<br>
+B: Because names/moves are the most likely reason to edit the file.<br>
+Use `-showAll` as a param for the exe to show all the fields.
+
+
+`-decrypt/encrype` must be use by itself. The other params can be used together, and in any order.
+
 
 To use the decrypt and encrypt function,type the command into a text file and save it as a .bat file. InFile is the name of the file you want to decrypt/encrypt. outFile is what you want to name the resulting file. Make sure its a different name. Make sure the .bat file is in the same folder as the MHW editor. then just drag the file you want to decrypt/encrypt over the .bat file and the file would work its magic.
 
