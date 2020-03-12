@@ -6,7 +6,7 @@ This editor works by allowing you to open files found in the MHW chunk and make 
 
 For exiting en masse, or importing/exporting, use the [[JSON saving/loading feature|Json Import and Export]].
 
-ToC
+Table of Contents
 ---
 
 - [Supported Formats](#Supported-Formats)
