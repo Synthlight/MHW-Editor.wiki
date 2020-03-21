@@ -52,6 +52,7 @@ Type | File Name
 [[Quest Rewards]] | .rem
 [[Recoil Mod Table]] | .gun_sd
 [[Reload Mod Table]] | .gun_rd
+[[Safi'Jiiva Awakening]] | .em104exp, .em104lb, .em104lbr, .em104wcd, .em104wud
 [[Sharpness]] | .kire
 [[Shell Table]] | .shl_tbl
 [[Skill Data]] (`Is Set Bonus` & `Icon Color`) | .skl_pt_dat
