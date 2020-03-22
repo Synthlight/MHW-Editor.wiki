@@ -113,6 +113,5 @@ Roadmap
 This is more of a personal wishlist of things I may or may not add in the future. (Or things I'm working on.)<br>
 This is not set in stone.
 
-- Working on .col support.
 - .shlp may come eventually. Maybe not. If I figure out a template for the file generic editing (with everything unknown) may happen.
 - .w{n}p param files will have offsets added when found.
