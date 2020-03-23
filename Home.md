@@ -115,3 +115,4 @@ This is not set in stone.
 
 - .shlp may come eventually. Maybe not. If I figure out a template for the file generic editing (with everything unknown) may happen.
 - .w{n}p param files will have offsets added when found.
+- Adding rows/data to existing files.
