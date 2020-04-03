@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Json Import/Export|Json Import and Export]]
 - [[Using Set Bonuses as Regular Skills|Skill-Data#using-set-bonuses-as-normal-skills]]
+- [[010 Templates]]
 
 File Types
 ---
