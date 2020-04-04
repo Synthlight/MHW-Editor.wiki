@@ -1,5 +1,7 @@
 * [[.col]]
 * [[.dtt_eda]]
+* [[.dtt_arg]]
+* [[.dtt_epg]]
 * [[.dtt_rsz]]
 * [[.em104iot]]
 * [[.evwp]]
