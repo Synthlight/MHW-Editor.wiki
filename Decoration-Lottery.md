@@ -1,8 +1,4 @@
 - ### [deco_lot.diot](../blob/master/Structs/MHW_Editor/Gems/DecoLottery.cs)
-
-- Data starts from offset 10
-- Each struct is 52 bytes in length
-
 ## Decoration Indexes & Id
 | Name | Id | Index |
 |:-------------------------------|:------|:-------|
