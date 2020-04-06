@@ -43,8 +43,6 @@ Type | File Name
 [[Mantle Params]] | .asp
 [[Melder Exchange]] | .mkex
 [[Melder Item]] | .mkit
-[[Monster Damage Attributes]] | .dtt_epg
-[[Monster Parts Group]] | .dtt_epg
 [[Monster Rage Params]] | .dtt_agr
 [[Palico Armors]] | .oam_dat
 [[Palico Weapons]] | .owp_dat
@@ -56,7 +54,6 @@ Type | File Name
 [[Reload Mod Table]] | .gun_rd
 [[Safi'Jiiva Awakening]] | .em104exp, .em104lb, .em104lbr, .em104wcd, .em104wud
 [[Sharpness]] | .kire
-[[Shell Params]] | .shlp
 [[Shell Table]] | .shl_tbl
 [[Skill Data]] (`Is Set Bonus` & `Icon Color`) | .skl_pt_dat
 [[Skill Data]] (Skill Parameters) | .skl_dat
