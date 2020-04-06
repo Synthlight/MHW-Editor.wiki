@@ -36,13 +36,15 @@ Type | File Name
 [[Item Crafting Table]] | .imk
 [[Item Deliveries]] | .stmp
 [[Items]] | .itm
+[[Item Lottery]] | .itlot
 [[Item Params]] | .plip
 [[Kinsect]] | .rod_inse
 [[Mantles]] | .ask
 [[Mantle Params]] | .asp
 [[Melder Exchange]] | .mkex
 [[Melder Item]] | .mkit
-[[Monster Drops]] (Carve/Cap/Kill/Shiny/Etc) | .itlot
+[[Monster Damage Attributes]] | .dtt_epg
+[[Monster Parts Group]] | .dtt_epg
 [[Monster Rage Params]] | .dtt_agr
 [[Palico Armors]] | .oam_dat
 [[Palico Weapons]] | .owp_dat
