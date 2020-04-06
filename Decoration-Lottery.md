@@ -3,22 +3,6 @@
 - Data starts from offset 10
 - Each struct is 52 bytes in length
 
-| Type | Name | Offsets |
-|:-----|:-----|:-----|
-| uint | Index |  Offset: 0 |
-| uint | Id |  Offset: 4 |
-| uint | Rarity 5 |  Offset: 8 |
-| uint | Rarity 6 |  Offset: 12 |
-| uint | Rarity 7|  Offset: 16 |
-| uint | Rarity 8|  Offset: 20 |
-| uint | Rarity 6 Streamstone |  Offset: 24 |
-| uint | Rarity 8 Streamstone |  Offset: 28 |
-| uint | Rarity 9 |  Offset: 32 |
-| uint | Rarity 10 |  Offset: 36 |
-| uint | Rarity 11 |  Offset: 40 |
-| uint | Rarity 12 |  Offset: 44 |
-| uint | Rarity 13 |  Offset: 48 |
-
 ## Decoration Indexes & Id
 | Name | Id | Index |
 |:-------------------------------|:------|:-------|
