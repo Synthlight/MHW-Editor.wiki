@@ -1,4 +1,4 @@
-- ### nativePC\common\equip\ [[deco_lot.diot]]
+- ### [deco_lot.diot](../blob/master/Structs/MHW_Editor/Gems/DecoLottery.cs)
 
 - Data starts from offset 10
 - Each struct is 52 bytes in length
