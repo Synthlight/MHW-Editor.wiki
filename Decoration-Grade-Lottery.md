@@ -1,5 +1,6 @@
-- ### [skillGemParam.sgpa](../blob/master/Structs/MHW_Editor/Gems/Gem.cs)
+- ### [deco_grade_lot.dglt](../blob/master/Structs/MHW_Editor/Gems/DecoGradeLottery.cs)
 
 ***
 
-- Warming Jewel 2 is listed at the very bottom, but not currently obtainable in the game
+- Each rarity column shows the percent chance of receiving a decoration of that tier.
+- All melding tickets are called melding feystones.
