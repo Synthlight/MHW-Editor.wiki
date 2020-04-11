@@ -78,6 +78,8 @@ Instructions
 
 To edit a file, you must first locate your chunk files and unchunk it. You can do so with [JodoZT's MHW Nochunk tool](https://www.nexusmods.com/monsterhunterworld/mods/411). This will give you access to the specific file types noted above. You can then run the editor and open the file. After you have made changes, you either need to create or copy the file path and place it in your NativePC folder. The altered file will not function if not placed in the correct file path(case-sensitive).
 
+[More info on extracting files.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
+
 **There are some simple things to note when attempting to edit files.**
 1. All alterations you make **requires** the latest version of [Stracker's Loader](https://www.nexusmods.com/monsterhunterworld/mods/1982) installed to function. 
 2. Back up your save file. Period. Making changes you don't fully understand can result in permanent changes to your save file, rendering it useless or permanently preventing you from having access to ingame features. It's best to do so before making changes and before every single MHW update.
