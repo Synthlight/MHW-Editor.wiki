@@ -2,4 +2,4 @@
 
 ***
 
-- Warming Jewel 2 is listed at the very bottom, but not currently obtainable in the game
+- Warming Jewel 2 is listed at the very bottom, but is not in the decoration lottery. 
