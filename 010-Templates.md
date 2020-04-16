@@ -15,6 +15,7 @@
 * [[.evwp]]
 * [[.itlot]]
 * [[.plip]]
+* [[.ransz]]
 * [[.shlp]]
 
 The common/pl templates may not be up-to-date. There are [auto-generated templates](../blob/master/010%20Templates/MHW_Editor) for the param files:<br>
