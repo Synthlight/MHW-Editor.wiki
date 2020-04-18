@@ -7,7 +7,7 @@
 * [[.dtt_epg]] Mostly completed
 * [[.dtt_msf]]
 * [[.dtt_rsz]] **Fully Mapped**
-* [[.dtt_sta]]
+* [[.dtt_sta]] Mostly completed, missing 1 unk
 * [[.em104glt]] **Fully Mapped**
 * [[.em104iot]] **Fully Mapped**
 * [[.em117glt]] **Fully Mapped**
