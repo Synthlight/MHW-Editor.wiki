@@ -19,7 +19,7 @@ Supported Formats
 
 Type | File Name
 --- | ---
-[[Armor Data]] | .am_dat
+[[Armor Data]] (And Charms) | .am_dat
 [[Augment Costs]] (HR) | .lbm_base, .lbm_skill
 [[Augment Costs]] (MR) | .new_lb, .new_lbr
 [[Augment Custom Parts]] (MR) | .cus_pa, .cus_par
