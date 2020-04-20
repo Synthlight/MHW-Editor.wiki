@@ -67,7 +67,7 @@ Type | File Name
 [[Upgrade Paths & Costs]] | .eq_cus
 [[Weapon Abilities]] | .wep_(wsd/wsl/glan/saxe)
 [[Weapon Data]] | .wp_dat/_g
-[[Weapon Params]] | .w{N}p
+[[Weapon Params]] | .w{N}p (Not all supported.)
 
 Supported but mostly unknown:
 - .arm_up
