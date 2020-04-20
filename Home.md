@@ -43,19 +43,24 @@ Type | File Name
 [[Mantle Params]] | .asp
 [[Melder Exchange]] | .mkex
 [[Melder Item]] | .mkit
+[[Monster Difficulty Params]] | .dtt_dif
 [[Monster Rage Params]] | .dtt_agr
+[[Monster Random Size Params]] | .dtt_rsz
+[[Monster Stamina Params]] | .dtt_sta
 [[Palico Armors]] | .oam_dat
 [[Palico Weapons]] | .owp_dat
 [[Plant Fertilizer]] | .plfe
 [[Plant Item]] | .plit
 [[Player Params]] | .plp
 [[Quest Rewards]] | .rem
+[[Quest Supply Box]] | .supp
 [[Recoil Mod Table]] | .gun_sd
 [[Reload Mod Table]] | .gun_rd
 [[Safi'Jiiva Awakening]] | .em104exp, .em104lb, .em104lbr, .em104wcd, .em104wud
 [[Safi'Jiiva Item Lottery]] | .em104iot
 [[Sharpness]] | .kire
 [[Shell Table]] | .shl_tbl
+[[Shlp]] | .shlp
 [[Skill Data]] (`Is Set Bonus` & `Icon Color`) | .skl_pt_dat
 [[Skill Data]] (Skill Parameters) | .skl_dat
 [[Skill Params]] (More Skill Parameters) | .plsp
