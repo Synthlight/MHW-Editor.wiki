@@ -16,7 +16,7 @@ _ | _
 [[.em117iot]] | **Fully Mapped**
 [[.evwp]] |
 [[.itlot]] | **Fully Mapped**
-[[.plip]] | Outdated. Us the [auto-generated](../blob/master/010%20Templates/MHW_Editor/PlData/PlItemParam.bt) one.
+[[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/MHW_Editor/PlData/PlItemParam.bt) one.
 [[.ransz]] | Mostly completed
 [[.shlp]] |
 
