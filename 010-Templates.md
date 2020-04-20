@@ -1,4 +1,4 @@
-Ext | Mapped?
+_ | _
 --- | ---
 [[.col]] |
 [[.dtt_arg]] | **Fully Mapped**
@@ -16,7 +16,7 @@ Ext | Mapped?
 [[.em117iot]] | **Fully Mapped**
 [[.evwp]] |
 [[.itlot]] | **Fully Mapped**
-[[.plip]] |
+[[.plip]] | Outdated. Us the [auto-generated](../blob/master/010%20Templates/MHW_Editor/PlData/PlItemParam.bt) one.
 [[.ransz]] | Mostly completed
 [[.shlp]] |
 
