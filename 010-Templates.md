@@ -11,9 +11,9 @@ File Extension | Status | In Editor
 [[.dtt_rsz]] | **Fully Mapped** | **Yes**
 [[.dtt_sta]] | Mostly completed, missing 1 unk | **Yes**
 [[.em104glt]] | **Fully Mapped** | No
-[[.em104iot]] | **Fully Mapped** | No
+[[.em104iot]] | **Fully Mapped** | **Yes**
 [[.em117glt]] | **Fully Mapped** | No
-[[.em117iot]] | **Fully Mapped** | **Yes**
+[[.em117iot]] | **Fully Mapped** | No
 [[.evwp]] | **Fully Mapped** | No
 [[.itlot]] | **Fully Mapped** | **Yes**
 [[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/MHW_Editor/PlData/PlItemParam.bt) one. | **Yes**
