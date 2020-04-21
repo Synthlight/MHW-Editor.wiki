@@ -1,24 +1,24 @@
-_ | _
---- | ---
-[[.col]] |
-[[.dtt_arg]] | **Fully Mapped**
-[[.dtt_clawc]] | **Fully Mapped**
-[[.dtt_cvc]] |
-[[.dtt_dif]] | **Fully Mapped**
-[[.dtt_eda]] | Mostly completed
-[[.dtt_epg]] | Mostly completed
-[[.dtt_msf]] |
-[[.dtt_rsz]] | **Fully Mapped**
-[[.dtt_sta]] | Mostly completed, missing 1 unk
-[[.em104glt]] | **Fully Mapped**
-[[.em104iot]] | **Fully Mapped**
-[[.em117glt]] | **Fully Mapped**
-[[.em117iot]] | **Fully Mapped**
-[[.evwp]] |
-[[.itlot]] | **Fully Mapped**
-[[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/MHW_Editor/PlData/PlItemParam.bt) one.
-[[.ransz]] | Mostly completed
-[[.shlp]] |
+File Extension | Status | In Editor
+--- | --- | ---
+[[.col]] | Needs More Work | **Yes**
+[[.dtt_arg]] | **Fully Mapped** | **Yes**
+[[.dtt_clawc]] | **Fully Mapped** | No
+[[.dtt_cvc]] | Needs More Work | No
+[[.dtt_dif]] | **Fully Mapped** | **Yes**
+[[.dtt_eda]] | Mostly completed | No
+[[.dtt_epg]] | Mostly completed | No
+[[.dtt_msf]] | Needs More Work | No
+[[.dtt_rsz]] | **Fully Mapped** | **Yes**
+[[.dtt_sta]] | Mostly completed, missing 1 unk | **Yes**
+[[.em104glt]] | **Fully Mapped** | No
+[[.em104iot]] | **Fully Mapped** | No
+[[.em117glt]] | **Fully Mapped** | No
+[[.em117iot]] | **Fully Mapped** | **Yes**
+[[.evwp]] | **Fully Mapped** | No
+[[.itlot]] | **Fully Mapped** | **Yes**
+[[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/MHW_Editor/PlData/PlItemParam.bt) one. | **Yes**
+[[.ransz]] | Mostly completed | No
+[[.shlp]] | Needs More Work | **Yes**
 
 The common/pl templates may not be up-to-date. There are [auto-generated templates](../blob/master/010%20Templates/MHW_Editor) for the param files:<br>
 Has pl skill, player, even some weapon params.
