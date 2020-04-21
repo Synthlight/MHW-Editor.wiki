@@ -23,3 +23,7 @@ File Extension | Status | In Editor
 
 The common/pl templates may not be up-to-date. There are [auto-generated templates](../blob/master/010%20Templates/MHW_Editor) for the param files:<br>
 Has pl skill, player, even some weapon params.
+
+
+**Disclaimer:**
+Templates may or may not be out of date if supported in editor. Always check with the editor for the most recent data.
