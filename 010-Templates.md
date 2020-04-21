@@ -10,6 +10,7 @@ File Extension | Status | In Editor
 [[.dtt_msf]] | Needs More Work | No
 [[.dtt_rsz]] | **Fully Mapped** | **Yes**
 [[.dtt_sta]] | Mostly completed, missing 1 unk | **Yes**
+[[.em_ss]] | Mostly completed, missing 1 unk | No
 [[.em104glt]] | **Fully Mapped** | No
 [[.em104iot]] | **Fully Mapped** | **Yes**
 [[.em117glt]] | **Fully Mapped** | No
