@@ -25,6 +25,7 @@ Type | File Name
 [[Augment Custom Parts]] (MR) | .cus_pa, .cus_par
 [[Bounties]] | .odr
 [[Coatings]] | .bbtbl
+[[Collisions]] | .col
 [[Crafting Material Costs]] | .eq_crt
 [[Decoration Grade Lottery]] | .dglt
 [[Decoration Lottery]] | .diot
