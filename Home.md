@@ -59,6 +59,7 @@ Type | File Name
 [[Recoil Mod Table]] | .gun_sd
 [[Reload Mod Table]] | .gun_rd
 [[Safi'Jiiva Awakening]] | .em104exp, .em104lb, .em104lbr, .em104wcd, .em104wud
+[[Safi'Jiiva Item Grade Lottery]] | .em104glt
 [[Safi'Jiiva Item Lottery]] | .em104iot
 [[Sharpness]] | .kire
 [[Shell Table]] | .shl_tbl
