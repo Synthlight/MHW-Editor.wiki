@@ -11,7 +11,7 @@ File Extension | Status | In Editor
 [[.dtt_rsz]] | **Fully Mapped** | **Yes**
 [[.dtt_sta]] | Mostly completed, missing 1 unk | **Yes**
 [[.em_ss]] | Mostly completed, missing 1 unk | **Yes**
-[[.em104glt]] | **Fully Mapped** | No
+[[.em104glt]] | **Fully Mapped** | **Yes**
 [[.em104iot]] | **Fully Mapped** | **Yes**
 [[.em117glt]] | **Fully Mapped** | No
 [[.em117iot]] | **Fully Mapped** | No
