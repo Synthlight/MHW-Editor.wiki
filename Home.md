@@ -66,6 +66,7 @@ Type | File Name
 [[Skill Data]] (`Is Set Bonus` & `Icon Color`) | .skl_pt_dat
 [[Skill Data]] (Skill Parameters) | .skl_dat
 [[Skill Params]] (More Skill Parameters) | .plsp
+[[Small Monster Size Params]] | .em_ss
 [[Upgrade Paths & Costs]] | .eq_cus
 [[Weapon Abilities]] | .wep_(wsd/wsl/glan/saxe)
 [[Weapon Data]] | .wp_dat/_g
