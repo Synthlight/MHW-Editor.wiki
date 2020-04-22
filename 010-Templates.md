@@ -2,7 +2,7 @@ File Extension | Status | In Editor
 --- | --- | ---
 [[.col]] | Needs More Work | **Yes**
 [[.dtt_arg]] | **Fully Mapped** | **Yes**
-[[.dtt_clawc]] | **Fully Mapped** | No
+[[.dtt_clawc]] | **Fully Mapped** | **Yes**
 [[.dtt_cvc]] | Needs More Work | No
 [[.dtt_dif]] | **Fully Mapped** | **Yes**
 [[.dtt_eda]] | Mostly completed | No
