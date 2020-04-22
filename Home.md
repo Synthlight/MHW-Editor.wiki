@@ -24,7 +24,7 @@ Type | File Name
 [[Augment Costs]] (MR) | .new_lb, .new_lbr
 [[Augment Custom Parts]] (MR) | .cus_pa, .cus_par
 [[Bounties]] | .odr
-[[Clagger Params]] | .dtt_clawc
+[[Monster Clagger Params]] | .dtt_clawc
 [[Coatings]] | .bbtbl
 [[Collisions]] | .col
 [[Crafting Material Costs]] | .eq_crt
