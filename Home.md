@@ -24,7 +24,6 @@ Type | File Name
 [[Augment Costs]] (MR) | .new_lb, .new_lbr
 [[Augment Custom Parts]] (MR) | .cus_pa, .cus_par
 [[Bounties]] | .odr
-[[Monster Clagger Params]] | .dtt_clawc
 [[Coatings]] | .bbtbl
 [[Collisions]] | .col
 [[Crafting Material Costs]] | .eq_crt
@@ -45,6 +44,7 @@ Type | File Name
 [[Mantle Params]] | .asp
 [[Melder Exchange]] | .mkex
 [[Melder Item]] | .mkit
+[[Monster Clagger Params]] | .dtt_clawc
 [[Monster Difficulty Params]] | .dtt_dif
 [[Monster Rage Params]] | .dtt_agr
 [[Monster Random Size Params]] | .dtt_rsz
