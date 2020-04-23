@@ -1,4 +1,4 @@
-The wp00/wp01/etc folders in hm/ are 0-based:
+The folders in `hm/` are 0-based:
 
 \# | Weapon
 --- | ---
