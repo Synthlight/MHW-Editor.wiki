@@ -20,3 +20,5 @@ To make something craftable: These are shared in both `eq_crt` & `eq_cus`:
   - If it's not set, the created weapon will still whow the upgrade UI, but the confirm button will do nothing and the weapon is corrupt.
   - As long as `Child_index_1` points to something, or another entry's `Child_index_1` point to ours, the weapon will be upgradable.
   - This last part works since weapons are 'upgradable' if they're 'downgradable'.
+
+You don't need to worry about tree positions in weapon data itself, the result will be the 'tree' tab just showing your weapons on top of each other, but they will appear in the list fine.
