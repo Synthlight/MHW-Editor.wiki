@@ -20,6 +20,7 @@ File Extension | Status | In Editor
 [[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/MHW_Editor/PlData/PlItemParam.bt) one. | **Yes**
 [[.ransz]] | Mostly completed | No
 [[.shlp]] | Needs More Work | **Yes**
+[[.w12p]] | Needs More Work | No
 
 The common/pl templates may not be up-to-date. There are [auto-generated templates](../blob/master/010%20Templates/MHW_Editor) for the param files:<br>
 Has pl skill, player, even some weapon params.
