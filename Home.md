@@ -26,7 +26,7 @@ Type | File Name
 [[Bounties]] | .odr
 [[Coatings]] | .bbtbl
 [[Collisions]] | .col
-[[Crafting Material Costs\|Crafting & Upgrades]] | .eq_crt
+[[Crafting Material Costs\|Crafting and Upgrades]] | .eq_crt
 [[Decoration Grade Lottery]] | .dglt
 [[Decoration Lottery]] | .diot
 [[Default Item Lists]] (For New Game) | .itlist
@@ -68,7 +68,7 @@ Type | File Name
 [[Skill Data]] (Skill Parameters) | .skl_dat
 [[Skill Params]] (More Skill Parameters) | .plsp
 [[Small Monster Size Params]] | .em_ss
-[[Upgrade Paths & Costs\|Crafting & Upgrades]] | .eq_cus
+[[Upgrade Paths & Costs\|Crafting and Upgrades]] | .eq_cus
 [[Weapon Abilities]] | .wep_(wsd/wsl/glan/saxe)
 [[Weapon Data]] | .wp_dat/_g
 [[Weapon Params]] | .w{N}p (Not all supported.)
