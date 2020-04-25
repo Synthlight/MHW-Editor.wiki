@@ -20,14 +20,13 @@ File Extension | Status | In Editor
 [[.itlot]] | **Fully Mapped** | **Yes**
 [[.lmt]] | Mostly completed | No
 [[.mbd]] | Needs More Work | No
-[[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/MHW_Editor/PlData/PlItemParam.bt) one. | **Yes**
+[[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/plip.bt) one. | **Yes**
 [[.ransz]] | Mostly completed | No
 [[.shlp]] | Needs More Work | **Yes**
 [[.w12p]] | Needs More Work | **Yes**
 [[.w13p]] | Needs More Work | **Yes**
 
-The common/pl templates may not be up-to-date. There are [auto-generated templates](../blob/master/010%20Templates/MHW_Editor) for the param files:<br>
-Has pl skill, player, even some weapon params.
+The `common/pl/` & `hm/` templates may not be up-to-date. There are [auto-generated templates](../blob/master/010%20Templates/) for most of the structs listed here.
 
 
 **Disclaimer:**
