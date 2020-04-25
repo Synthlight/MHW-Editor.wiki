@@ -21,7 +21,7 @@ File Extension | Status | In Editor
 [[.ransz]] | Mostly completed | No
 [[.shlp]] | Needs More Work | **Yes**
 [[.w12p]] | Needs More Work | **Yes**
-[[.w13p]] | Needs More Work | No
+[[.w13p]] | Needs More Work | **Yes**
 
 The common/pl templates may not be up-to-date. There are [auto-generated templates](../blob/master/010%20Templates/MHW_Editor) for the param files:<br>
 Has pl skill, player, even some weapon params.
