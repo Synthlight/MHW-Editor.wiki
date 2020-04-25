@@ -17,6 +17,7 @@ File Extension | Status | In Editor
 [[.em117iot]] | **Fully Mapped** | No
 [[.evwp]] | **Fully Mapped** | No
 [[.itlot]] | **Fully Mapped** | **Yes**
+[[.mbd]] | Needs More Work | No
 [[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/MHW_Editor/PlData/PlItemParam.bt) one. | **Yes**
 [[.ransz]] | Mostly completed | No
 [[.shlp]] | Needs More Work | **Yes**
