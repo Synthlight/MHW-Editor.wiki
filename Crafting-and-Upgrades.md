@@ -3,6 +3,9 @@
 
 ***
 
+Crafting KT Weapons
+---
+
 These two files governs crafting tables and I'm not sure of the exact relations, but I can tell you a few thing from making the craftable KT mod.
 
 To make something craftable: These are shared in both `eq_crt` & `eq_cus`:
@@ -22,3 +25,9 @@ To make something craftable: These are shared in both `eq_crt` & `eq_cus`:
   - This last part works since weapons are 'upgradable' if they're 'downgradable'.
 
 You don't need to worry about tree positions in weapon data itself, the result will be the 'tree' tab just showing your weapons on top of each other, but they will appear in the list fine.
+
+Crafting Safi Weapons
+---
+Nope. It won't work.
+
+You need to do the same as above to make them upgradable, but the weapon does not spawn with it's initial augment, and any attempt to update it results in the game crashing.
