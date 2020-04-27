@@ -1,18 +1,18 @@
 The folders in `hm/` are 0-based:
 
-\# | Weapon
---- | ---
-wp00 | Great Sword
-wp01 | Sword & Shield
-wp02 | Dual Blades
-wp03 | Long Sword
-wp04 | Hammer
-wp05 | Hunting Horn
-wp06 | Lance
-wp07 | Gunlance
-wp08 | Switch Axe
-wp09 | Charge Blade
-wp10 | Insect Glaive
-wp11 | Bow
-wp12 | HBG
-wp13 | LBG
+\# | Weapon | Model
+--- | --- | ---
+wp00 | Great Sword | two
+wp01 | Sword & Shield | one
+wp02 | Dual Blades | sou
+wp03 | Long Sword | swo
+wp04 | Hammer | ham
+wp05 | Hunting Horn | hue
+wp06 | Lance | lan
+wp07 | Gunlance | gun
+wp08 | Switch Axe | saxe
+wp09 | Charge Blade | caxe
+wp10 | Insect Glaive | rod
+wp11 | Bow | bow
+wp12 | HBG | hbg
+wp13 | LBG | lbg
