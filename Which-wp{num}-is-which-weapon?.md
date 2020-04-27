@@ -1,4 +1,5 @@
-The folders in `hm/` are 0-based:
+The folders in `hm/` are 0-based. The model folders are under `wp/`.<br>
+This is the same order they appear in throughout  the data files too.
 
 \# | Weapon | Model
 --- | --- | ---
