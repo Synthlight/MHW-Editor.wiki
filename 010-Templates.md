@@ -16,6 +16,7 @@ File Extension | Status | In Editor
 [[.em104iot]] | **Fully Mapped** | **Yes**
 [[.em117glt]] | **Fully Mapped** | No
 [[.em117iot]] | **Fully Mapped** | No
+[[.epv3]] | Needs More Work | No
 [[.evam]] | Mostly completed | No
 [[.evwp]] | **Fully Mapped** | No
 [[.fsm]] | Needs More Work | No
