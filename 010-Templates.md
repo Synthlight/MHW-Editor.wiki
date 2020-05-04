@@ -14,8 +14,8 @@ File Extension | Status | In Editor
 [[.em_ss]] | Mostly completed, missing 1 unk | **Yes**
 [[.em104glt]] | **Fully Mapped** | **Yes**
 [[.em104iot]] | **Fully Mapped** | **Yes**
-[[.em117glt]] | **Fully Mapped** | No
-[[.em117iot]] | **Fully Mapped** | No
+[[.em117glt]] | **Fully Mapped** | **Yes**
+[[.em117iot]] | **Fully Mapped** | **Yes**
 [[.epv3]] | Needs More Work | No
 [[.evam]] | Mostly completed | No
 [[.evwp]] | **Fully Mapped** | No
