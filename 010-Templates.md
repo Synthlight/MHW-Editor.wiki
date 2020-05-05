@@ -25,7 +25,7 @@ File Extension | Status | In Editor
 [[.lmt]] | Mostly completed | No
 [[.mbd]] | Needs More Work | No
 [[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/plip.bt) one. | **Yes**
-[[.ransz]] | Mostly completed | No
+[[.ransz]] | Mostly completed | **Yes**
 [[.shlp]] | Needs More Work | **Yes**
 [[.w12p]] | Needs More Work | **Yes**
 [[.w13p]] | Needs More Work | **Yes**
