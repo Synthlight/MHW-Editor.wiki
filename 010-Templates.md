@@ -23,7 +23,7 @@ File Extension | Status | In Editor
 [[.gmd]] | **Fully Mapped** | No
 [[.itlot]] | **Fully Mapped** | **Yes**
 [[.lmt]] | Mostly completed | No
-[[.mbd]] | Needs More Work | No
+[[.mbd]] | Needs More Work | Not Released
 [[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/plip.bt) one. | **Yes**
 [[.ransz]] | Mostly completed | **Yes**
 [[.shlp]] | Needs More Work | **Yes**
