@@ -1,6 +1,6 @@
 File Extension | Status | In Editor
 --- | --- | ---
-[[.aeq]] | Mostly completed | No
+[[.aeq]] | Mostly completed | Not Released
 [[.col]] | Needs More Work | **Yes**
 [[.dtt_arg]] | **Fully Mapped** | **Yes**
 [[.dtt_clawc]] | **Fully Mapped** | **Yes**
