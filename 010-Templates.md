@@ -36,4 +36,4 @@ The `common/pl/` & `hm/` templates may not be up-to-date. There are [auto-genera
 Templates may or may not be out of date if supported in editor. Always check with the editor for the most recent data.
 
 Most templates chould list the autyhors withing the template itself.<br>
-For general Credits see [[here|Credits]].
+For general credits see [[here|Credits]].
