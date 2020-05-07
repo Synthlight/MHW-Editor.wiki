@@ -16,3 +16,4 @@ Mutant, for all your work on the shell table, gunner files, & M notation.<br>
 YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
 zentol, thanks for helping with a lot of structs.<br>
 zhangtaoxinzi, for MHWNoChunk.<br>
+云落羽Loren, for .aeq template.<br>
