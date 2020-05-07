@@ -4,6 +4,7 @@
 - [[010 Templates]]
 - [[Which wp{num} is which weapon]]
 - [[Time-Gated Content]]
+- [[Credits]]
 
 File Types
 ---
