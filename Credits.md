@@ -7,6 +7,8 @@ Faith (ライトニング), & Bright Drive, for helping with the pl data, .col, 
 Freschu, for your original editor & your struct documentation made this so much easier to finish.<br>
 FusionR (aka Fusion86), for Cirilla / .gmd template.<br>
 Koushikin, for your help with .odr.<br>
+mhvuze, for WorldChunkTool.<br>
 Mutant, for all your work on the shell table, gunner files, & M notation.<br>
 YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
 zentol, thanks for helping with a lot of structs.<br>
+zhangtaoxinzi, for MHWNoChink.<br>
