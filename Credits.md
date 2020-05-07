@@ -1,3 +1,7 @@
+To all those nameless heroes in the MHW modding discord whom have helped with the other tools, data dumps, etc.
+
+If I've left someone out and you want your name here, let me know.
+
 Aeri, you helped me a lot with the structs.<br>
 Asterisk, for lots of templates & structures.<br>
 CrazyT, for the MHW research repo.<br>
