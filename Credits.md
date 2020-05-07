@@ -11,4 +11,4 @@ mhvuze, for WorldChunkTool.<br>
 Mutant, for all your work on the shell table, gunner files, & M notation.<br>
 YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
 zentol, thanks for helping with a lot of structs.<br>
-zhangtaoxinzi, for MHWNoChink.<br>
+zhangtaoxinzi, for MHWNoChunk.<br>
