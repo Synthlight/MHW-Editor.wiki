@@ -1,10 +1,11 @@
 Aeri, you helped me a lot with the structs.<br>
-Asterisk for lots of templates & structures.<br>
-CrazyT for the MHW research repo.<br>
+Asterisk, for lots of templates & structures.<br>
+CrazyT, for the MHW research repo.<br>
 DoofDork, for your help with .diot, .dglt, and a bunch of templates.<br>
 dtlnor, for your help with pl & skill param, and a bunch of other templates.<br>
-Faith (ライトニング) & Bright Drive for helping with the pl data, .col, and other stuff.<br>
+Faith (ライトニング), & Bright Drive, for helping with the pl data, .col, and other stuff.<br>
 Freschu, for your original editor & your struct documentation made this so much easier to finish.<br>
+FusionR, for Cirilla.<br>
 Koushikin, for your help with .odr.<br>
 Mutant, for all your work on the shell table, gunner files, & M notation.<br>
 YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
