@@ -13,6 +13,7 @@ Table of Contents
 - [Instructions](#Instructions)
 - [Command Line Params](#Command-Line-Params)
 - [Roadmap](#Roadmap)
+- [[Credits]]
 
 Supported Formats
 ---
