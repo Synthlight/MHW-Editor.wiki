@@ -1,5 +1,6 @@
 Aeri, you helped me a lot with the structs.<br>
 Asterisk for lots of templates & structures.<br>
+CrazyT for the MHW research repo.<br>
 DoofDork, for your help with .diot, .dglt, and a bunch of templates.<br>
 dtlnor, for your help with pl & skill param, and a bunch of other templates.<br>
 Faith (ライトニング) & Bright Drive for helping with the pl data, .col, and other stuff.<br>
