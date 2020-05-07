@@ -32,6 +32,8 @@ File Extension | Status | In Editor
 
 The `common/pl/` & `hm/` templates may not be up-to-date. There are [auto-generated templates](../blob/master/010%20Templates/) for most of the structs listed here.
 
-
 **Disclaimer:**
 Templates may or may not be out of date if supported in editor. Always check with the editor for the most recent data.
+
+Most templates chould list the autyhors withing the template itself.<br>
+For general Credits see [[here|Credits]].
