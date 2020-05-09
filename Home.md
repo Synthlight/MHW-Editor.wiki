@@ -46,9 +46,9 @@ Type | File Name
 [[Melder Exchange]] | .mkex
 [[Melder Item]] | .mkit
 [[Monster Rage Params]] | .dtt_agr
-[[Monster Parts Group]] | .dtt_epg
 [[Monster Clagger Params]] | .dtt_clawc
 [[Monster Difficulty Params]] | .dtt_dif
+[[Monster Parts Group]] | .dtt_epg
 [[Monster Random Size Params]] | .dtt_rsz
 [[Monster Stamina Params]] | .dtt_sta
 [[Palico Armors]] | .oam_dat
@@ -65,7 +65,7 @@ Type | File Name
 [[Safi'Jiiva Item Lottery]] | .em104iot
 [[Sharpness]] | .kire
 [[Shell Table]] | .shl_tbl
-[[Shlp]] | .shlp
+[[Shell Params]] | .shlp
 [[Skill Data]] (`Is Set Bonus` & `Icon Color`) | .skl_pt_dat
 [[Skill Data]] (Skill Parameters) | .skl_dat
 [[Skill Params]] (More Skill Parameters) | .plsp
