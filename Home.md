@@ -45,9 +45,10 @@ Type | File Name
 [[Mantle Params]] | .asp
 [[Melder Exchange]] | .mkex
 [[Melder Item]] | .mkit
+[[Monster Rage Params]] | .dtt_agr
+[[Monster Parts Group]] | .dtt_epg
 [[Monster Clagger Params]] | .dtt_clawc
 [[Monster Difficulty Params]] | .dtt_dif
-[[Monster Rage Params]] | .dtt_agr
 [[Monster Random Size Params]] | .dtt_rsz
 [[Monster Stamina Params]] | .dtt_sta
 [[Palico Armors]] | .oam_dat
