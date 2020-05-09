@@ -7,7 +7,7 @@ File Extension | Status | In Editor
 [[.dtt_cvc]] | Needs More Work | No
 [[.dtt_dif]] | **Fully Mapped** | **Yes**
 [[.dtt_eda]] | Mostly completed | No
-[[.dtt_epg]] | Mostly completed | No
+[[.dtt_epg]] | Mostly completed | Not Released
 [[.dtt_msf]] | Needs More Work | No
 [[.dtt_rsz]] | **Fully Mapped** | **Yes**
 [[.dtt_sta]] | Mostly completed, missing 1 unk | **Yes**
