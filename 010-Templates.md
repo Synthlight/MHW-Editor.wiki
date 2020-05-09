@@ -6,7 +6,7 @@ File Extension | Status | In Editor
 [[.dtt_clawc]] | **Fully Mapped** | **Yes**
 [[.dtt_cvc]] | Needs More Work | No
 [[.dtt_dif]] | **Fully Mapped** | **Yes**
-[[.dtt_eda]] | Mostly completed | No
+[[.dtt_eda]] | Mostly completed | Not Released
 [[.dtt_epg]] | Mostly completed | Not Released
 [[.dtt_msf]] | Needs More Work | No
 [[.dtt_rsz]] | **Fully Mapped** | **Yes**
