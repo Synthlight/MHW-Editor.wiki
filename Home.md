@@ -33,7 +33,9 @@ Type | File Name
 [[Decoration Lottery]] | .diot
 [[Default Item Lists]] (For New Game) | .itlist
 [[Endemic Size Definition]] (NOT Spawn Rules) | .ransz
+[[Equipment Store Unlock Data]] | .sed
 [[Gems]] | .sgpa
+[[Guild Card Data]] (BG/Title/Pose/etc) | .gcod
 [[HH Music Skills/Notes]] | .msk
 [[HH Music Skills/Params]] | .mske
 [[Item Crafting Table]] | .imk
@@ -42,6 +44,8 @@ Type | File Name
 [[Item Lottery]] | .itlot
 [[Item Params]] | .plip
 [[Kinsect]] | .rod_inse
+[[Kulve Taroth Item Grade Lottery]] | .em117glt
+[[Kulve Taroth Item Lottery]] | .em117iot
 [[Mantles]] | .ask
 [[Mantle Params]] | .asp
 [[Melder Exchange]] | .mkex
@@ -56,6 +60,7 @@ Type | File Name
 [[Motion Blend Data]] | .mbd
 [[Palico Armors]] | .oam_dat
 [[Palico Weapons]] | .owp_dat
+[[Pendant Data]] | .ch_dat
 [[Plant Fertilizer]] | .plfe
 [[Plant Item]] | .plit
 [[Player Params]] | .plp
@@ -69,18 +74,22 @@ Type | File Name
 [[Sharpness]] | .kire
 [[Shell Table]] | .shl_tbl
 [[Shell Params]] | .shlp
+[[Shop List]] | .slt
 [[Skill Data]] (`Is Set Bonus` & `Icon Color`) | .skl_pt_dat
 [[Skill Data]] (Skill Parameters) | .skl_dat
 [[Skill Params]] (More Skill Parameters) | .plsp
 [[Small Monster Size Params]] | .em_ss
+[[Steam Reward List]] | .srl
 [[Upgrade Paths & Costs\|Crafting and Upgrades]] | .eq_cus
 [[Weapon Abilities]] | .wep_(wsd/wsl/glan/saxe)
 [[Weapon Data]] | .wp_dat/_g
+[[Weapon Layered Augments]] | .cus_otr, .cus_ou
 [[Weapon Params]] | .w{N}p (Not all supported.)
 
 Supported but mostly unknown:
 - .arm_up
 - .emst
+- .rfur
 - .swer
 - .swpc
 - .swpi
