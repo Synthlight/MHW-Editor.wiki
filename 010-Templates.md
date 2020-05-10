@@ -1,13 +1,13 @@
 File Extension | Status | In Editor
 --- | --- | ---
-[[.aeq]] | Mostly completed | Not Released
+[[.aeq]] | Mostly completed | **Yes**
 [[.col]] | Needs More Work | **Yes**
 [[.dtt_arg]] | **Fully Mapped** | **Yes**
 [[.dtt_clawc]] | **Fully Mapped** | **Yes**
 [[.dtt_cvc]] | Needs More Work | No
 [[.dtt_dif]] | **Fully Mapped** | **Yes**
-[[.dtt_eda]] | Mostly completed | Not Released
-[[.dtt_epg]] | Mostly completed | Not Released
+[[.dtt_eda]] | Mostly completed | **Yes**
+[[.dtt_epg]] | Mostly completed | **Yes**
 [[.dtt_msf]] | Needs More Work | No
 [[.dtt_rsz]] | **Fully Mapped** | **Yes**
 [[.dtt_sta]] | Mostly completed, missing 1 unk | **Yes**
@@ -23,7 +23,7 @@ File Extension | Status | In Editor
 [[.gmd]] | **Fully Mapped** | No
 [[.itlot]] | **Fully Mapped** | **Yes**
 [[.lmt]] | Mostly completed | No
-[[.mbd]] | Needs More Work | Not Released
+[[.mbd]] | Needs More Work | **Yes**
 [[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/plip.bt) one. | **Yes**
 [[.ransz]] | Mostly completed | **Yes**
 [[.shlp]] | Needs More Work | **Yes**
