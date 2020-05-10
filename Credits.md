@@ -19,3 +19,110 @@ YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
 zentol, thanks for helping with a lot of structs.<br>
 zhangtaoxinzi, for MHWNoChunk.<br>
 云落羽Loren, for .aeq template.<br>
+
+Individual Credits
+---
+Where known, to those who have helped or provided templates.<br>
+For the ones from FreShu's wiki, I've listed them as FSWiki. I don't know exactly who did what there but these are the people credited on that wiki:
+- MHVuze
+- hexhexhex
+- Fusion
+- vBar0th
+- Aradi147
+- stratas
+- Emissary Of Infinity
+- Eternallydissolved
+- MoonBunnie
+
+
+File | Credit
+--- | ---
+.aeq | 云落羽Loren
+.am_dat | FSWiki
+.arm_up | chuanhsing
+.ask |
+.asp |
+.bbtbl | FSWiki
+.ch_dat |
+.col | ライトニング (Faith) / dtlnor
+.cus_otr |
+.cus_ou |
+.cus_pa |
+.cus_par |
+.dglt | DoofDork
+.diot | DoofDork
+.dtt_agr |
+.dtt_clawc |
+.dtt_dif | DoofDork / Asterisk
+.dtt_eda | DoofDork
+.dtt_epg | DoofDork / Asterisk
+.dtt_rsz | DoofDork
+.dtt_sta | DoofDork
+.em104exp |
+.em104glt | DoofDork
+.em104iot | DoofDork
+.em104lb |
+.em104lbr |
+.em104wcd |
+.em104wud |
+.em117glt | DoofDork
+.em117iot | DoofDork
+.emst |
+.em_ss | DoofDork
+.eq_crt | zentol
+.eq_cus | zentol
+.gcod |
+.gun_rd | Mutant
+.gun_sd | Mutant
+.imk |
+.itlist |
+.itlot | DoofDork
+.itm | FSWiki
+.kire | FSWiki
+.lbm_base | FSWiki
+.lbm_skill | FSWiki
+.mbd | DoofDork / dtlnor
+.mkex | FSWiki
+.mkit | FSWiki
+.msk | FSWiki
+.mske |
+.new_lb | zentol
+.new_lbr |
+.odr | Koushikin
+.owp_dat | FSWiki
+.oam_dat | FSWiki
+.plfe | zentol
+.plip | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Asterisk
+.plit | zentol
+.plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki
+.plsp | ライトニング (Faith) / dtlnor / FSWiki
+.ransz | DoofDork
+.rem |
+.rfur |
+.rod_inse |
+.sed |
+.sgpa | FSWiki
+.shl_tbl | FSWiki / Mutant
+.skl_dat | FSWiki
+.skl_pt_dat | FSWiki
+.shlp |
+.slt |
+.srl |
+.stmp | FSWiki
+.supp |
+.swer |
+.swpc |
+.swpi |
+.swpn |
+.trdr |
+.trsr |
+.w10p |
+.w11p | ライトニング (Faith)
+.w12p | dltnor
+.w13p | dltnor
+.wep_glan | Aeri
+.wep_saxe | Aeri
+.wep_wsd | Aeri
+.wep_wsl | FSWiki / Aeri
+.wp_dat | FSWiki / Aeri
+.wp_dat_g | FSWiki / Aeri
