@@ -13,6 +13,7 @@ FusionR (aka Fusion86), for Cirilla / .gmd template.<br>
 Koushikin, for your help with .odr.<br>
 mhvuze, for WorldChunkTool.<br>
 Mutant, for all your work on the shell table, gunner files, & M notation.<br>
+Stracker, for the loader, without which none of the edited files would work.<br>
 woshimj001, for help with some files/templates.<br>
 YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
 zentol, thanks for helping with a lot of structs.<br>
