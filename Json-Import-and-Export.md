@@ -1,7 +1,7 @@
 ## A note on which file types work:
 
 The system was made for and works on most files in common/equip/ & common/item/.
-A lot of the newer file types, such as .col, .shlp, .dtt_XXX, .mbd, .aeq, etc. Have a completely separate save/local system that doesn't track changes in any way, and do not work with json in any way.
+A lot of the newer file types, such as .col, .shlp, .dtt_XXX, .mbd, .aeq, etc. Have a completely separate save/load system that doesn't track changes in any way, and do not work with json in any way.
 
 I'll try to do something for this eventually, so bear in mind you will want to track the changed you make to files like these on your own.
 
