@@ -3,7 +3,7 @@
 The system was made for and works on most files in common/equip/ & common/item/.
 A lot of the newer file types, such as .col, .shlp, .dtt_XXX, .mbd, .aeq, etc. Have a completely separate save/load system that doesn't track changes in any way, and do not work with json in any way.
 
-I'll try to do something for this eventually, so bear in mind you will want to track the changed you make to files like these on your own.
+I'll try to do something for this eventually, so bear in mind you will want to track the changes you make to files like these on your own.
 
 If the file opens as one single large grid: json works.<br>
 If the file opens as a series of grids, or there's text/labels in there, json won't work.
