@@ -72,6 +72,7 @@ File | Credit
 .eq_crt | zentol
 .eq_cus | zentol
 .gcod |
+.gmd | FSWiki / FusionR (Fusion86)
 .gun_rd | Mutant
 .gun_sd | Mutant
 .imk |
