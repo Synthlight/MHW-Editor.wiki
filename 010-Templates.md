@@ -18,12 +18,13 @@ File Extension | Status | In Editor
 [[.em117iot]] | **Fully Mapped** | **Yes**
 [[.epv3]] | Needs More Work | No
 [[.evam]] | Mostly completed | No
-[[.evwp]] | **Fully Mapped** | No
+[.evwp](https://github.com/zStatykz/MHW_EVWP_Template/blob/master/EVWP_Template.bt) | **Fully Mapped** (External Link) | No
 [[.fsm]] | Needs More Work | No
 [[.gmd]] | **Fully Mapped** | No
 [[.itlot]] | **Fully Mapped** | **Yes**
 [[.lmt]] | Mostly completed | No
 [[.mbd]] | Needs More Work | **Yes**
+[.mod3](https://github.com/TheCrazyT/MHW-Research/blob/master/010%20Templates/MOD3.bt) | Mostly completed (External Link) | No
 [[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/plip.bt) one. | **Yes**
 [[.ransz]] | Mostly completed | **Yes**
 [[.shlp]] | Needs More Work | **Yes**
