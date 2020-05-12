@@ -28,6 +28,7 @@ File Extension | Status | In Editor
 [[.plip]] | Possibly outdated. Us the [auto-generated](../blob/master/010%20Templates/plip.bt) one. | **Yes**
 [[.ransz]] | Mostly completed | **Yes**
 [[.shlp]] | Needs More Work | **Yes**
+[.sobj](https://github.com/DaveuRrr/MHWResearch/blob/master/MHW%20Iceborne/Standalone/IB_SOBJ_cEM.bt) | Mostly completed (External Link) | No
 [[.w12p]] | Needs More Work | **Yes**
 [[.w13p]] | Needs More Work | **Yes**
 
