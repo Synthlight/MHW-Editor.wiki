@@ -39,3 +39,5 @@ Templates may or may not be out of date if supported in editor. Always check wit
 
 Most templates chould list the autyhors withing the template itself.<br>
 For general credits see [[here|Credits]].
+
+The ones marked with "External Link" are not done by me in any way, and are linked for convenience.
