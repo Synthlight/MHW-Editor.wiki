@@ -132,6 +132,11 @@ Roadmap
 This is more of a personal wishlist of things I may or may not add in the future. (Or things I'm working on.)<br>
 This is not set in stone.
 
-- .shlp may come eventually. Maybe not. If I figure out a template for the file generic editing (with everything unknown) may happen.
-- .w{n}p param files will have offsets added when found.
+- .w{n}p param files.
+  - A work in progress. Will probably be done in a week or two (but with everything unknown).
 - Adding rows/data to existing files.
+  - This is partially supported for some files, but it breaks json so isn't used in most in /equip/.
+- Paste.
+  - Copy works out-of-the-box. You can paste into Excel or something easily. Paste is another story. It involves me having to write something from scratch to handle it, and it hasn't been a priority.
+- Filtering.
+  - Requires complex work to be able to function on files with nested structs and such like col. May happen eventually.
