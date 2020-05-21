@@ -122,7 +122,9 @@ Command Line Params
 
 `-decrypt/encrypt` must be used by itself. The other params can be used together, and in any order.
 
-To use the decrypt and encrypt function,type the command into a text file and save it as a .bat file. InFile is the name of the file you want to decrypt/encrypt. outFile is what you want to name the resulting file. Make sure its a different name. Make sure the .bat file is in the same folder as the MHW editor. then just drag the file you want to decrypt/encrypt over the .bat file and the file would work its magic.
+To use the decrypt and encrypt function, type the command into a text file and save it as a .bat file. `inFile` is the name of the file you want to decrypt/encrypt. `outFile` is what you want to name the resulting file. Make sure its a different name. Make sure the .bat file is in the same folder as the MHW editor.<br>
+e.g. `MHW-Editor.exe -decrypt C:\in.file C:\out.file`<br>
+[Understanding Command Line Arguments and How to Use Them](https://www.bleepingcomputer.com/tutorials/understanding-command-line-arguments-and-how-to-use-them/)
 
 To use the unlock command make a shortcut of the MHW editor exe. Then right click said shortcut and click properties.You should see a target field. add the line "-unlock" to the end of it without the quotation marks. Save and exit. whenever you use the shortcut to open the editor, some previously uneditable fields should be able to be edited now.
 
