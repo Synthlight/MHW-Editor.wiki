@@ -15,6 +15,7 @@ If I've left someone out and you want your name here, let me know.
  - Koushikin, for your help with .odr.<br>
  - mhvuze, for WorldChunkTool.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
+ - renkian, for a few offsets in pl param.<br>
  - Stracker, for the loader, without which none of the edited files would work.<br>
  - woshimj001, for help with some files/templates.<br>
  - YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
@@ -97,7 +98,7 @@ File | Credit
 .plfe | zentol
 .plip | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Asterisk
 .plit | zentol
-.plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Dankest Maymay / Altraz1234
+.plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Dankest Maymay / Altraz1234 / renkian
 .plsp | ライトニング (Faith) / dtlnor / FSWiki / Aeri
 .ransz | DoofDork
 .rem |
