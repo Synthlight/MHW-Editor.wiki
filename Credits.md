@@ -5,6 +5,7 @@ If I've left someone out and you want your name here, let me know.
 Aeri, you helped me a lot with the structs.<br>
 Asterisk, for lots of templates & structures.<br>
 CrazyT, for the MHW research repo.<br>
+Dankest Maymay, for help identifying the correct order of evade/dodge in pl param.<br>
 DoofDork, for your help with .diot, .dglt, and a bunch of templates.<br>
 dtlnor, for your help with pl & skill param, a bunch of templates, wp param files, & .col translations.<br>
 Faith (ライトニング), & Bright Drive, for helping with the pl data, .col, and other stuff.<br>
@@ -95,7 +96,7 @@ File | Credit
 .plfe | zentol
 .plip | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Asterisk
 .plit | zentol
-.plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki
+.plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Dankest Maymay
 .plsp | ライトニング (Faith) / dtlnor / FSWiki / Aeri
 .ransz | DoofDork
 .rem |
