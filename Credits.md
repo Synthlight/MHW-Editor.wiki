@@ -6,7 +6,7 @@ Aeri, you helped me a lot with the structs.<br>
 Asterisk, for lots of templates & structures.<br>
 CrazyT, for the MHW research repo.<br>
 DoofDork, for your help with .diot, .dglt, and a bunch of templates.<br>
-dtlnor, for your help with pl & skill param, a bunch of templates, & .col translations.<br>
+dtlnor, for your help with pl & skill param, a bunch of templates, wp param files, & .col translations.<br>
 Faith (ライトニング), & Bright Drive, for helping with the pl data, .col, and other stuff.<br>
 Freschu, for your original editor & your struct documentation made this so much easier to finish.<br>
 FusionR (aka Fusion86), for Cirilla / .gmd template.<br>
@@ -96,7 +96,7 @@ File | Credit
 .plip | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Asterisk
 .plit | zentol
 .plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki
-.plsp | ライトニング (Faith) / dtlnor / FSWiki
+.plsp | ライトニング (Faith) / dtlnor / FSWiki / Aeri
 .ransz | DoofDork
 .rem |
 .rfur |
@@ -117,8 +117,18 @@ File | Credit
 .swpn |
 .trdr |
 .trsr |
-.w10p |
-.w11p | ライトニング (Faith)
+.w00p | dtlnor
+.w01p | dtlnor
+.w02p | dtlnor
+.w03p | dtlnor
+.w04p | dtlnor
+.w05p | dtlnor
+.w06p | dtlnor
+.w07p | dtlnor
+.w08p | dtlnor
+.w09p | dtlnor
+.w10p | dtlnor
+.w11p | ライトニング (Faith) / dtlnor
 .w12p | dltnor
 .w13p | dltnor
 .wep_glan | Aeri
