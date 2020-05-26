@@ -71,6 +71,7 @@ Type | File Name
 [[Safi'Jiiva Awakening]] | .em104exp, .em104lb, .em104lbr, .em104wcd, .em104wud
 [[Safi'Jiiva Item Grade Lottery]] | .em104glt
 [[Safi'Jiiva Item Lottery]] | .em104iot
+[[Scoutfly Params]] | .gip
 [[Sharpness]] | .kire
 [[Shell Table]] | .shl_tbl
 [[Shell Params]] | .shlp
@@ -84,7 +85,7 @@ Type | File Name
 [[Weapon Abilities]] | .wep_(wsd/wsl/glan/saxe)
 [[Weapon Data]] | .wp_dat/_g
 [[Weapon Layered Augments]] | .cus_otr, .cus_ou
-[[Weapon Params]] | .w{N}p (Not all supported.)
+[[Weapon Params]] | .w{N}p
 
 Supported but mostly unknown:
 - .arm_up
