@@ -3,6 +3,7 @@ To all those nameless heroes in the MHW modding discord whom have helped with th
 If I've left someone out and you want your name here, let me know.
 
  - Aeri, you helped me a lot with the structs.<br>
+ - Altraz1234, for identifying some clutch/stamina stuff in pl param.<br>
  - Asterisk, for lots of templates & structures.<br>
  - CrazyT, for the MHW research repo.<br>
  - Dankest Maymay, for help identifying the correct order of evade/dodge in pl param.<br>
@@ -96,7 +97,7 @@ File | Credit
 .plfe | zentol
 .plip | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Asterisk
 .plit | zentol
-.plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Dankest Maymay
+.plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Dankest Maymay / Altraz1234
 .plsp | ライトニング (Faith) / dtlnor / FSWiki / Aeri
 .ransz | DoofDork
 .rem |
