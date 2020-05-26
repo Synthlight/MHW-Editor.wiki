@@ -3,4 +3,4 @@
 
 ***
 
-Not many of these are done, they are a series of params similar to item, skill, & player params.
+Most of the fields are unknown. A large section of each weapon param files is shared amongst all of them. The rest of the files are weapon specific params.
