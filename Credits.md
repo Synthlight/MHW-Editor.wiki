@@ -10,6 +10,7 @@ If I've left someone out and you want your name here, let me know.
  - DoofDork, for your help with .diot, .dglt, and a bunch of templates.<br>
  - dtlnor, for your help with pl & skill param, a bunch of templates, wp param files, & .col translations.<br>
  - Faith (ライトニング), & Bright Drive, for helping with the pl data, .col, and other stuff.<br>
+ - fen, for help identifying item rank in eq_crt/cus.<br>
  - Freschu, for your original editor & your struct documentation made this so much easier to finish.<br>
  - FusionR (aka Fusion86), for Cirilla / .gmd template.<br>
  - Koushikin, for your help with .odr.<br>
@@ -72,8 +73,8 @@ File | Credit
 .em117iot | DoofDork
 .emst |
 .em_ss | DoofDork
-.eq_crt | zentol
-.eq_cus | zentol
+.eq_crt | zentol, fen
+.eq_cus | zentol, fen
 .gcod |
 .gmd | FSWiki / FusionR (Fusion86)
 .gun_rd | Mutant
