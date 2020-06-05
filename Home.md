@@ -121,7 +121,8 @@ Warframe & Fallen Order both have it. Wherever you find it, here's known Good MD
 File/Source | MD5
 --- | ---
 oo2core 8 (Fallen Order) | 9b7f9e3e4931b80257da5e1b626db43a
-oo2core 8 (Warframe) | c1a0dd317543035221327d44f07c3d06
+oo2core 8 (Warframe [1]) | c1a0dd317543035221327d44f07c3d06
+oo2core 8 (Warframe [2]) | 224df07f2fc2bd829f3b221bb5ef1a31
 oo2core 7 (Unknown) | b486c6f46a3d802966d04911a619b2ed
 
 Command Line Params
