@@ -29,7 +29,8 @@ gm017_005 | Barrel Bomb
 If you open the .col in the data folder, you will find three items in the Names column.<br>
 In this page, we're going to open with (gm017_000 Large Barrel Bomb) as an example.<br>
 I think the Unk4 in the Atks of "OOTARU EM" is the blowing damage to monsters (80).<br>
-It's the damage (40) that Unk3 does when it self-destructs in the Atks of "OOTARU PL".
+It's the damage (40) that Unk3 does when it self-destructs in the Atks of "OOTARU PL".<br>
+-- dudou
 
 Thanks to dudou for pointing this out.
 
