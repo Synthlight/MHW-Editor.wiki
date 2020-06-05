@@ -6,9 +6,11 @@ If I've left someone out and you want your name here, let me know.
  - Altraz1234, for identifying some clutch/stamina stuff in pl param.<br>
  - Asterisk, for lots of templates & structures.<br>
  - CrazyT, for the MHW research repo.<br>
+ - creepycrops, for weapon param help.<br>
  - Dankest Maymay, for help identifying the correct order of evade/dodge in pl param.<br>
  - DoofDork, for your help with .diot, .dglt, and a bunch of templates.<br>
  - dtlnor, for your help with pl & skill param, a bunch of templates, wp param files, & .col translations.<br>
+ - dudou, for weapon param help.<br>
  - Faith (ライトニング), & Bright Drive, for helping with the pl data, .col, and other stuff.<br>
  - fen, for help identifying item rank in eq_crt/cus.<br>
  - Freschu, for your original editor & your struct documentation made this so much easier to finish.<br>
@@ -16,7 +18,8 @@ If I've left someone out and you want your name here, let me know.
  - Koushikin, for your help with .odr.<br>
  - mhvuze, for WorldChunkTool.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
- - renkian, for a few offsets in pl param.<br>
+ - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
+ - ristora777, for weapon param help.<br>
  - Stracker, for the loader, without which none of the edited files would work.<br>
  - woshimj001, for help with some files/templates.<br>
  - YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
@@ -123,16 +126,16 @@ File | Credit
 .trsr |
 .w00p | dtlnor
 .w01p | dtlnor
-.w02p | dtlnor
-.w03p | dtlnor
+.w02p | dtlnor / renkian
+.w03p | dtlnor / renkian
 .w04p | dtlnor
-.w05p | dtlnor
+.w05p | dtlnor / dudou
 .w06p | dtlnor
-.w07p | dtlnor
-.w08p | dtlnor
-.w09p | dtlnor
-.w10p | dtlnor
-.w11p | ライトニング (Faith) / dtlnor
+.w07p | dtlnor / renkian / dudou / creepycrops / ristora777
+.w08p | dtlnor / renkian
+.w09p | dtlnor / renkian / dudou
+.w10p | dtlnor / renkian / ristora777
+.w11p | ライトニング (Faith) / dtlnor / renkian
 .w12p | dltnor
 .w13p | dltnor
 .wep_glan | Aeri
