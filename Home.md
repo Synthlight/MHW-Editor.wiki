@@ -103,7 +103,7 @@ Instructions
 
 To edit a file, you must first locate your chunk files and unchunk it. You can do so with [JodoZT's MHW Nochunk tool](https://www.nexusmods.com/monsterhunterworld/mods/411). This will give you access to the specific file types noted above. You can then run the editor and open the file. After you have made changes, you either need to create or copy the file path and place it in your NativePC folder. The altered file will not function if not placed in the correct file path(case-sensitive).
 
-[More info on extracting files.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
+[More info on extracting files.](#Extracting-Game-Files)
 
 **There are some simple things to note when attempting to edit files.**
 1. All alterations you make **requires** the latest version of [Stracker's Loader](https://www.nexusmods.com/monsterhunterworld/mods/1982) installed to function. 
@@ -111,6 +111,18 @@ To edit a file, you must first locate your chunk files and unchunk it. You can d
 3. Making changes can cause certain features to stop functioning or functioning correctly. If this happens you can either revert your changes or delete your altered file and start over. I suggest you keep an unaltered copy of the unchunked file around, just in case.
 4. Using older files after a MHW update can and will cause issues with your game. They need to be replaced whenever a new version is added to the chunks.
 5. Use common sense when altering files. Consider how your changes might effect other players. If you're doing something that might ruin their experience, **DO NOT** use these changes in multiplayer. A majority of players do not want to see you one shot a monster.
+
+Extracting Game Files
+---
+[More info on extracting files.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)<br>
+Where to get oo2core 7/8:<br>
+Warframe & Fallen Order both have it. Wherever you find it, here's known Good MD5s to verify against:
+
+File/Source | MD5
+--- | ---
+oo2core 8 (Fallen Order) | 9b7f9e3e4931b80257da5e1b626db43a
+oo2core 8 (Warframe) | c1a0dd317543035221327d44f07c3d06
+oo2core 7 (Unknown) | b486c6f46a3d802966d04911a619b2ed
 
 Command Line Params
 ---
