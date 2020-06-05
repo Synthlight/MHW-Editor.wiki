@@ -150,8 +150,6 @@ Roadmap
 This is more of a personal wishlist of things I may or may not add in the future. (Or things I'm working on.)<br>
 This is not set in stone.
 
-- .w{n}p param files.
-  - A work in progress. Will probably be done in a week or two (but with everything unknown).
 - Adding rows/data to existing files.
   - This is partially supported for some files, but it breaks json so isn't used in most in /equip/.
 - Paste.
