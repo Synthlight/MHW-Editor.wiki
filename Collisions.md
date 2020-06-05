@@ -1,12 +1,28 @@
-- *.col
+- [*.col](../blob/master/010%20Templates/col.bt)
 
 ***
 
 You can't add wounds to non-claw attacks. It's probably an exe-locked thing.
 
+Hit-Lag
+---
 Hit-Lag is the slowdown that occurs in the animation when you hit something.
 - Hit-Lag itself is the duration of the actual lag.
 - Hit-Lag Multiplier is the effect on the animation speed. 1.0 == 100% speed.
 - It's 'lag', but you could technically speed up the animation instead.
 - Also note **THIS WILL DESYNC ANIMATIONS IN MULTIPLAYER!**
 - If you mess with this but still wanna play with friends, make sure everyone has a copy of the same .col file.
+
+Bomb Damage
+---
+Bomb Damage isn't an item param, it spawns an object (Gimmick specifically) which has a .col which had the damage it does:
+Gimmick Id | Bomb
+--- | ---
+gm017_000 | Large Barrel Bomb
+gm017_001 | Mega Barrel Bomb
+gm017_002 | Barrel Bomb
+gm017_003 | Bounce Bomb
+gm017_004 | Mega Bounce Bomb
+gm017_005 | Barrel Bomb
+
+Thanks to dudou for pointing this out.
