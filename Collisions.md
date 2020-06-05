@@ -15,7 +15,8 @@ Hit-Lag is the slowdown that occurs in the animation when you hit something.
 
 Bomb Damage
 ---
-Bomb Damage isn't an item param, it spawns an object (Gimmick specifically) which has a .col which had the damage it does:
+Bomb Damage isn't an item param, it spawns an object (Gimmick specifically) which has a .col which had the damage it does:<br>
+(In `Assets/gm/`)
 Gimmick Id | Bomb
 --- | ---
 gm017_000 | Large Barrel Bomb
@@ -26,3 +27,14 @@ gm017_004 | Mega Bounce Bomb
 gm017_005 | Barrel Bomb
 
 Thanks to dudou for pointing this out.
+
+Training Pole (And Other Training Stuff)
+---
+The stuff in the training area are technically 'small monsters':<br>
+(In `em/`)
+Monster Id | Object
+--- | ---
+ems062/00 | Small Barrel
+ems062/01 | Large Barrel
+ems062/02 | Training Pole
+ems062/03 | Wood Dummy (IB)
