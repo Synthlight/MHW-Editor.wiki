@@ -2,4 +2,4 @@
 
 ***
 
-- Power/Speed/Heal/Element refer to the "Kinsect Stats" array in IG [[Weapon-Params]].
+- Power/Speed/Heal/Element are indexes that refer to the "Kinsect Stats" array in IG [[Weapon-Params]].
