@@ -134,7 +134,7 @@ File | Credit
 .w07p | dtlnor / renkian / dudou / creepycrops / ristora777
 .w08p | dtlnor / renkian
 .w09p | dtlnor / renkian / dudou
-.w10p | dtlnor / renkian / ristora777
+.w10p | dtlnor / renkian / ristora777 / creepycrops
 .w11p | ライトニング (Faith) / dtlnor / renkian
 .w12p | dltnor
 .w13p | dltnor
