@@ -154,5 +154,3 @@ This is not set in stone.
   - This is partially supported for some files, but it breaks json so isn't used in most in /equip/.
 - Paste.
   - Copy works out-of-the-box. You can paste into Excel or something easily. Paste is another story. It involves me having to write something from scratch to handle it, and it hasn't been a priority.
-- Filtering.
-  - Requires complex work to be able to function on files with nested structs and such like col. May happen eventually.
