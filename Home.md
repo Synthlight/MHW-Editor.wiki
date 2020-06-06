@@ -1,4 +1,4 @@
-This editor works by allowing you to open files found in the MHW chunk and make changes to them.
+This editor works by allowing you to open files found in the MHW chunks and make changes to them.
 
 **You can download the editor from [Github](../releases) or [Nexus](https://www.nexusmods.com/monsterhunterworld/mods/2068).**
 
