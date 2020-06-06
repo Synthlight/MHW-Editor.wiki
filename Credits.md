@@ -47,7 +47,7 @@ File | Credit
 .aeq | 云落羽Loren
 .am_dat | FSWiki
 .arm_up | chuanhsing
-.ask |
+.ask | Aeri
 .asp |
 .bbtbl | FSWiki
 .ch_dat |
