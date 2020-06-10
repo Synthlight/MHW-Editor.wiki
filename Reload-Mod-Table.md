@@ -1,4 +1,4 @@
-- ### [gunner_reload.gun_rd](../blob/master/Structs/MHW_Editor/Weapons/GunnerReload.cs)
+- ### [gunner_reload.gun_rd](../blob/master/010%20Templates/gun_rd.bt)
 
 ***
 
