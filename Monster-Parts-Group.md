@@ -1,4 +1,4 @@
-- ### [.dtt_epg]
+- ### [.dtt_epg](../blob/master/010%20Templates/dtt_epg.bt)
 
 ***
 - PartIdMR tells us if a monster that appeared in low/high rank is also in master rank.
