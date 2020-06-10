@@ -1,4 +1,4 @@
-- ### [gunner_shoot.gun_sd](../blob/master/Structs/MHW_Editor/Weapons/GunnerShoot.cs)
+- ### [gunner_shoot.gun_sd](../blob/master/010%20Templates/gun_sd.bt)
 
 ***
 
