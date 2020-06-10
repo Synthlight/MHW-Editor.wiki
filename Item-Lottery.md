@@ -1,4 +1,4 @@
-- ### [.itlot](../blob/master/Structs/MHW_Editor/Items/ItemLottery.cs)
+- ### [.itlot](../blob/master/010%20Templates/itlot.bt)
 
 ***
 
