@@ -4,7 +4,7 @@ Whenever you make any changes, these changes are tracked, so long as the file is
 Loading/opening any file (even the same one) will clear those tracked changes.
 
 You can use the `Save Changes as JSON` button to save the changes you made to a json file.<br>
-**THIS DOES NOT CLEAR THE TRACKED CHANGES**.<br>
+**SAVING THE FILE, OR JSON, DOES NOT CLEAR THE TRACKED CHANGES**.<br>
 You can also save/merge the json with an existing json file.
 
 Loading a json files loads the changes as **UNSAVED**, tracked changes. Press the normal save button to save them.
