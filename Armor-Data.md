@@ -1,4 +1,4 @@
-- ### [armor.am_dat](../blob/master/Structs/MHW_Editor/Armors/Armor.cs)
+- ### [armor.am_dat](../blob/master/010%20Templates/am_dat.bt)
 
 ***
 
