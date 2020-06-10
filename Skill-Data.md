@@ -1,5 +1,5 @@
-- ### [skill_data.skl_dat](../blob/master/Structs/MHW_Editor/Skills/SkillDat.cs)
-- ### [skill_point_data.skl_pt_dat](../blob/master/Structs/MHW_Editor/Skills/SkillPointData.cs)
+- ### [skill_data.skl_dat](../blob/master/010%20Templates/skl_dat.bt)
+- ### [skill_point_data.skl_pt_dat](../blob/master/010%20Templates/skl_pt_dat.bt)
 
 ***
 
