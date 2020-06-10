@@ -1,4 +1,4 @@
-- ### [deco_grade_lot.dglt](../blob/master/Structs/MHW_Editor/Gems/DecoGradeLottery.cs)
+- ### [deco_grade_lot.dglt](../blob/master/010%20Templates/dglt.bt)
 
 ***
 
