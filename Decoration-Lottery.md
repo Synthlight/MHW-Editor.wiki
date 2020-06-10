@@ -1,4 +1,4 @@
-- ### [deco_lot.diot](../blob/master/Structs/MHW_Editor/Gems/DecoLottery.cs)
+- ### [deco_lot.diot](../blob/master/010%20Templates/diot.bt)
 ## Decoration Indexes & Id
 | Name | Id | Index |
 |:-------------------------------|:------|:-------|
