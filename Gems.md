@@ -1,4 +1,4 @@
-- ### [skillGemParam.sgpa](../blob/master/Structs/MHW_Editor/Gems/Gem.cs)
+- ### [skillGemParam.sgpa](../blob/master/010%20Templates/sgpa.bt)
 
 ***
 
