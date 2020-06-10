@@ -1,4 +1,4 @@
-- ### [.rod_inse](../blob/master/Structs/MHW_Editor/Weapons/RodInsect.cs)
+- ### [.rod_inse](../blob/master/010%20Templates/rod_inse.bt)
 
 ***
 
