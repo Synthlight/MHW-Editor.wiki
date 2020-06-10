@@ -130,6 +130,8 @@ Thanks to JodoZT for some of these.
 Command Line Params
 ---
 
+- `path/to/file.ext`
+  - The editor will try to open the first passed as the first argument. This means it'll work with "Open With" and can be associated as the default program for X file.
 - `-decrypt inFile outFile {key}`
 - `-encrypt inFile outFile {key}`
   - Key is optional if the type is known. (Known keys and their file associations are [here](../blob/master/MHW-Template/EncryptionKeys.cs).)
