@@ -1,3 +1,3 @@
-- ### [itemData.itm](../blob/master/Structs/MHW_Editor/Items/Item.cs)
+- ### [itemData.itm](../blob/master/010%20Templates/itm.bt)
 
 ***
