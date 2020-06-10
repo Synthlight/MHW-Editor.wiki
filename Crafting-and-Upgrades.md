@@ -1,5 +1,5 @@
-- ### [.eq_crt](../blob/master/Structs/MHW_Editor/Items/EqCrt_Base.cs)
-- ### [.eq_cus](../blob/master/Structs/MHW_Editor/Items/EqCus_Base.cs)
+- ### [.eq_crt](../blob/master/010%20Templates/eq_crt.bt)
+- ### [.eq_cus](../blob/master/010%20Templates/eq_cus.bt)
 
 ***
 
