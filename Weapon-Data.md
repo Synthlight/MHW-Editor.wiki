@@ -1,5 +1,5 @@
-- ### [{melee weapon}.wp_dat](../blob/master/Structs/MHW_Editor/Weapons/Melee.cs)
-- ### [{ranged weapon}.wp_dat_g](../blob/master/Structs/MHW_Editor/Weapons/Ranged.cs)
+- ### [{melee weapon}.wp_dat](../blob/master/010%20Templates/wp_dat.bt)
+- ### [{ranged weapon}.wp_dat_g](../blob/master/010%20Templates/wp_dat_g.bt)
 
 ***
 
