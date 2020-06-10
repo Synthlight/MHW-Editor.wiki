@@ -1,4 +1,4 @@
-- ### [.dtt_agr](../blob/master/Generated/MHW_Editor/Monsters/MonsterEnrage.cs)
+- ### [.dtt_agr](../blob/master/010%20Templates/dtt_agr.bt)
 
 ***
 
