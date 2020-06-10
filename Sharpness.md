@@ -1,4 +1,4 @@
- - kireaji.kire
+ - ### [kireaji.kire](../blob/master/010%20Templates/kire.bt)
 
 ***
 
