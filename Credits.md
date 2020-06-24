@@ -21,7 +21,7 @@ If I've left someone out and you want your name here, let me know.
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
  - ristora777, for weapon param help.<br>
  - Stracker, for the loader, without which none of the edited files would work.<br>
- - woshimj001, for help with some files/templates.<br>
+ - woshimj001, for help with some files/templates, and chS translations.<br>
  - YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
  - zentol, thanks for helping with a lot of structs.<br>
  - zhangtaoxinzi, for MHWNoChunk.<br>
@@ -65,6 +65,7 @@ File | Credit
 .dtt_epg | DoofDork / Asterisk
 .dtt_rsz | DoofDork
 .dtt_sta | DoofDork
+.ecp | dtlnor
 .em104exp |
 .em104glt | DoofDork
 .em104iot | DoofDork
@@ -130,7 +131,7 @@ File | Credit
 .w03p | dtlnor / renkian
 .w04p | dtlnor
 .w05p | dtlnor / dudou
-.w06p | dtlnor
+.w06p | dtlnor / renkian
 .w07p | dtlnor / renkian / dudou / creepycrops / ristora777
 .w08p | dtlnor / renkian
 .w09p | dtlnor / renkian / dudou
