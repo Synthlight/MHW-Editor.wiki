@@ -1,4 +1,11 @@
-## Saving & Loading as Json
+Table of Contents
+---
+
+- [Saving & Loading as Json](#saving--loading-as-json)
+- [Converting Old File to Json](#convert-old-file-to-json)
+
+Saving & Loading as Json
+---
 
 Whenever you make any changes, these changes are tracked, so long as the file is still open.<br>
 Loading/opening any file (even the same one) will clear those tracked changes.
@@ -82,3 +89,17 @@ Wildcard matches will be used as a fallback if no direct matches are found.<br>
 This mean you can mix targeted IDs for specific rows, and a wildcard for any unmatched row.
 
 If multiple matches are found for a single row both will be applied in ascending order.
+
+Convert Old File to Json
+---
+Basically, you load the base file, then the 'modded' file on top. So the second file loaded becomes tracked changes which you can then export as json.<br>
+In order for this to work:
+- **YOU MUST USE THE UNMODDED BASE FILE TO START WITH!**
+- The base file must be from the **SAME CHUNK** that the modded file is based off of.
+
+To use it just:
+- Open the unmodded base file.
+- Now, click "Convert file to JSON Changes", and select the modded file.
+- That's it.<br>
+Now the changes made in that file are tracked changes in the edit, as if you made the edits yourself.<br>
+Now you can export as json, or make more edits or whatever.
