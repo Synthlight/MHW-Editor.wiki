@@ -52,6 +52,7 @@ Type | File Name
 [[Melder Item]] | .mkit
 [[Monster Rage Params]] | .dtt_agr
 [[Monster Clagger Params]] | .dtt_clawc
+[[Monster Common Params]] | .ecp
 [[Monster Damage Attributes]] | .dtt_eda
 [[Monster Difficulty Params]] | .dtt_dif
 [[Monster Parts Group]] | .dtt_epg
