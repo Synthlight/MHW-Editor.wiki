@@ -2,7 +2,7 @@ Table of Contents
 ---
 
 - [Saving & Loading as Json](#saving--loading-as-json)
-- [Converting Old File to Json](#convert-old-file-to-json)
+- [Converting an Old File to Json](#converting-an-old-file-to-json)
 
 Saving & Loading as Json
 ---
@@ -90,7 +90,7 @@ This mean you can mix targeted IDs for specific rows, and a wildcard for any unm
 
 If multiple matches are found for a single row both will be applied in ascending order.
 
-Convert Old File to Json
+Converting an Old File to Json
 ---
 Basically, you load the base file, then the 'modded' file on top. So the second file loaded becomes tracked changes which you can then export as json.<br>
 In order for this to work:
