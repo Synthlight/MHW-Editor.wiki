@@ -15,6 +15,7 @@ If I've left someone out and you want your name here, let me know.
  - fen, for help identifying item rank in eq_crt/cus.<br>
  - Freschu, for your original editor & your struct documentation made this so much easier to finish.<br>
  - FusionR (aka Fusion86), for Cirilla / .gmd template.<br>
+ - halfevil13, for help with w04p & pl_param.<br>
  - Koushikin, for your help with .odr.<br>
  - mhvuze, for WorldChunkTool.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
@@ -103,7 +104,7 @@ File | Credit
 .plfe | zentol
 .plip | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Asterisk
 .plit | zentol
-.plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Dankest Maymay / Altraz1234 / renkian
+.plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Dankest Maymay / Altraz1234 / renkian / halfevil13
 .plsp | ライトニング (Faith) / dtlnor / FSWiki / Aeri
 .ransz | DoofDork
 .rem |
@@ -129,7 +130,7 @@ File | Credit
 .w01p | dtlnor
 .w02p | dtlnor / renkian
 .w03p | dtlnor / renkian
-.w04p | dtlnor
+.w04p | dtlnor / halfevil13
 .w05p | dtlnor / dudou
 .w06p | dtlnor / renkian
 .w07p | dtlnor / renkian / dudou / creepycrops / ristora777
