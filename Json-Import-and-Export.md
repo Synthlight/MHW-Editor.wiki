@@ -16,8 +16,7 @@ You can also save/merge the json with an existing json file.
 
 Loading a json files loads the changes as **UNSAVED**, tracked changes. Press the normal save button to save them.
 
-This system is designed to be safe to use between game update versions. The goal is you can quickly re-extract the newer files from a newer chunk and reapply the same changes to the same rows.<br>
-This still hasn't been completely tested across game updates since we haven't had one since it's release, it may have a few hiccups in it.
+This system is designed to be safe to use between game update versions. The goal is you can quickly re-extract the newer files from a newer chunk and reapply the same changes to the same rows.
 
 A json file looks like this:
 ```json
