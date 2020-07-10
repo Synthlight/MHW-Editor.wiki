@@ -103,3 +103,15 @@ To use it just:
 - That's it.<br>
 Now the changes made in that file are tracked changes in the edit, as if you made the edits yourself.<br>
 Now you can export as json, or make more edits or whatever.
+
+Example:<br>
+File `A`: The unmodded file from **G4**.<br>
+File `B`: The modded file from **G4** you don't have json for.<br>
+File `C`: The unmodded file from **G5**.<br>
+
+- Open file `A`.
+  - Select convet to json, pick file `B`.
+  - Export to json.
+- Open file `C`.
+  - Import json.
+  - Save and do whatever you want.
