@@ -2,6 +2,7 @@
 
 ***
 
+- The 'Sharpness' column in wp_dat is a reference to the row number in this file.
 - All values range from 0-400.
 - All values overlap on the bar, from right->left. Meaning purple has the lowest priority, and red the highest.
 - You want to stagger your values with the right values being higher and going down as you go left.
