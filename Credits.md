@@ -15,6 +15,7 @@ If I've left someone out and you want your name here, let me know.
  - fen, for help identifying item rank in eq_crt/cus.<br>
  - Freschu, for your original editor & your struct documentation made this so much easier to finish.<br>
  - FusionR (aka Fusion86), for Cirilla / .gmd template.<br>
+ - GraillLord, for finding some LS wp param values.<br>
  - halfevil13, for help with w04p & pl_param.<br>
  - Koushikin, for your help with .odr.<br>
  - mhvuze, for WorldChunkTool.<br>
@@ -129,7 +130,7 @@ File | Credit
 .w00p | dtlnor
 .w01p | dtlnor
 .w02p | dtlnor / renkian
-.w03p | dtlnor / renkian
+.w03p | dtlnor / renkian / GraillLord
 .w04p | dtlnor / halfevil13
 .w05p | dtlnor / dudou
 .w06p | dtlnor / renkian
