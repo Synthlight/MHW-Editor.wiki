@@ -26,6 +26,7 @@ If I've left someone out and you want your name here, let me know.
  - Stracker, for the loader, without which none of the edited files would work.<br>
  - woshimj001, for help with some files/templates, and chS translations.<br>
  - YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
+ - zappyjohn, for identifying some Argosy trading stuff.
  - zentol, thanks for helping with a lot of structs.<br>
  - zhangtaoxinzi, for MHWNoChunk.<br>
  - 云落羽Loren, for .aeq template.<br>
@@ -126,7 +127,7 @@ File | Credit
 .swpc |
 .swpi |
 .swpn |
-.trdr |
+.trdr | zappyjohn
 .trsr |
 .w00p | dtlnor
 .w01p | dtlnor
