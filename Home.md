@@ -21,6 +21,7 @@ Supported Formats
 Type | File Name
 --- | ---
 [[Arena Equipment]] | .aeq
+[[Argosy Trading]] | .trdr
 [[Armor Data]] (And Charms) | .am_dat
 [[Augment Costs]] (HR) | .lbm_base, .lbm_skill
 [[Augment Costs]] (MR) | .new_lb, .new_lbr
@@ -96,7 +97,6 @@ Supported but mostly unknown:
 - .swpc
 - .swpi
 - .swpn
-- .trdr
 - .trsr
 
 Instructions
