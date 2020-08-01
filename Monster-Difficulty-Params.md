@@ -1,4 +1,4 @@
-- ### [.dtt_dif](../blob/master/010%20Templates/dtt_dif.bt)
+- ### [em_difficulty.dtt_dif](../blob/master/010%20Templates/dtt_dif.bt)
 
 ***
 
