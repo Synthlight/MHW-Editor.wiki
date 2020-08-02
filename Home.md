@@ -70,6 +70,7 @@ Type | File Name
 [[Quest Supply Box]] | .supp
 [[Recoil Mod Table]] | .gun_sd
 [[Reload Mod Table]] | .gun_rd
+[[Room Animal Slots]] | .ranml
 [[Safi'Jiiva Awakening]] | .em104exp, .em104lb, .em104lbr, .em104wcd, .em104wud
 [[Safi'Jiiva Item Grade Lottery]] | .em104glt
 [[Safi'Jiiva Item Lottery]] | .em104iot
