@@ -109,6 +109,7 @@ File | Credit
 .plit | zentol
 .plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Dankest Maymay / Altraz1234 / renkian / halfevil13
 .plsp | ライトニング (Faith) / dtlnor / FSWiki / Aeri
+.ranml | woshimj001
 .ransz | DoofDork
 .rem |
 .rfur |
