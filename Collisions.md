@@ -4,7 +4,7 @@
 
 You can't add wounds to non-claw attacks. It's probably an exe-locked thing.
 
-Motion Values (MVs) are how much of your total raw is used for that specific attack. So a 0.7 MV is 70% of your total raw.
+Motion Values (MVs) are how much of your total raw is used for that specific attack. So a 0.7 MV is 70% of your total raw.<br>
 For .col files, the percentage is used directly so 70 == 70%.
 
 Hit-Lag
