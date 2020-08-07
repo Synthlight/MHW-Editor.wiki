@@ -67,9 +67,13 @@ If the struct can't be found, it's simply ignored. Wildcards aren't supported fo
 If a target ID (row) isn't found, it'll simply be ignored on load.<br>
 Inside the ID entry, it's just a list of "column ID" : "value".
 
-You can set '*' as any row ID and it will apply to all rows.
+You can set `*` as any row ID and it will apply to all rows.<br>
+You cal also set parts of the ID as wildcards: `4|Low_Rank|*|Head`. (Or even `*|*|*|*`, which is functionally equivalent to just `*`.)<br>
+Note that when doing the partial wildcard, you must have the **SAME** number of `|`!<br>
+You cannot do: `4|Low*lar|Head` or: `4|Low*Rank|Regular|Head`.<br>
+Either the whole thing is `*` or individual sections are. It will not work as a partial match within a word.
 
-Wildcard example:
+Wildcard examples:
 ```json
 {
   "targetFile": "weapon.eq_cus",
@@ -78,6 +82,9 @@ Wildcard example:
     "Entries": {
       "*": {
         "Mat_1_Count": 1
+      },
+      "13|*|Regular|Head": {
+        "Dragon_Res": 10
       }
     }
   }
