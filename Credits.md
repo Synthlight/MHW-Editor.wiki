@@ -16,7 +16,7 @@ If I've left someone out and you want your name here, let me know.
  - Freschu, for your original editor & your struct documentation made this so much easier to finish.<br>
  - FusionR (aka Fusion86), for Cirilla / .gmd template.<br>
  - GraillLord, for finding some LS wp param values.<br>
- - halfevil13, for help with w04p & pl_param.<br>
+ - halfevil13, for help with w04p, pl_param, odr, & col.<br>
  - Koushikin, for your help with .odr.<br>
  - mhvuze, for WorldChunkTool.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
@@ -55,7 +55,7 @@ File | Credit
 .asp |
 .bbtbl | FSWiki
 .ch_dat |
-.col | ライトニング (Faith) / dtlnor
+.col | ライトニング (Faith) / dtlnor, halfevil13, woshimj001
 .cus_otr |
 .cus_ou |
 .cus_pa |
@@ -101,7 +101,7 @@ File | Credit
 .mske |
 .new_lb | zentol
 .new_lbr |
-.odr | Koushikin
+.odr | Koushikin, halfevil13
 .owp_dat | FSWiki
 .oam_dat | FSWiki
 .plfe | zentol
