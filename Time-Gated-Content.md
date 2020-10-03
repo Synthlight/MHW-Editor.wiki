@@ -1,3 +1,10 @@
+Certain items, usually those in event quests, are added to the game files before they are officially released.<br>
+If you acquire these items before their street date, you will just get "Incorrect value in save data" until the target date comes around.
+
+To get around this, you can use the [Time Gate Remover - Item Unblock Plugin](https://www.nexusmods.com/monsterhunterworld/mods/3822).
+
+These are all the time gated items as of 2020-10-01 (Fatalis update).
+
 **All times listed are UTC!**
 
 Weapons
