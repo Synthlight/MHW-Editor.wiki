@@ -1,3 +1,5 @@
+**All times listed are UTC!**
+
 Weapons
 ---
 
