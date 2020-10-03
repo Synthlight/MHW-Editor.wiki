@@ -1,75 +1,75 @@
 Weapons
 ---
 
-Release Date | Weapon Type | Id/Name
---- | --- | ---
-2020-10-01 | Longsword | 225: Azure Star "Dragon Dance"+
-2020-10-01 | Bow | 236: Azure Era "Soaring Dragon"
-2020-10-01 | Bow | 237: Azure Era "Soaring Dragon"+
+Release Date | Weapon Type | Name | Id
+--- | --- | --- | ---
+2020-10-01 | Longsword | Azure Star "Dragon Dance"+ | 225
+2020-10-01 | Bow | Azure Era "Soaring Dragon" | 236
+2020-10-01 | Bow | Azure Era "Soaring Dragon"+ | 237
 
 Armors
 ---
 
-Release Date | Id/Name | Slot(s)
---- | --- | ---
-2020-10-01 | 526: Azure Age α+ | Hair/Haori/Sleeve/Obi/Geta
-2020-10-01 | 716: Azure Age Layered | Head/Chest/Arms/Torso/Legs
-2020-10-01 | 525: Azure Starlord Layered | Head/Chest/Arms/Torso/Legs
-2020-10-23 | 715: Buff Body α+ Layered | Head/Chest/Arms/Torso/Legs
-2020-10-16 | 722: Buff Body γ+ Layered | Head/Chest/Arms/Torso/Legs
-2020-10-23 | 537: Claire+ Layered | Head/Chest/Arms/Torso/Legs
-2020-10-16 | 446: Clockwork α+ Layered | Head/Chest/Arms/Torso/Legs
-2020-10-16 | 625: Clockwork β+ Layered | Head/Chest/Arms/Torso/Legs
-2020-10-16 | 500: Demonlord α+ | Hair/Cloak/Blackarm/Belt/Boots
-2020-10-16 | 508: Demonlord Layered | Head/Chest/Arms/Torso/Legs
-2020-10-16 | 692: Guildwork+ Layered | Head/Chest/Arms/Torso/Legs
-2020-10-16 | 675: Guild Palace+ Layered | Head/Chest/Arms/Torso/Legs
-2020-10-16 | 536: Leon+ Layered | Head/Chest/Arms/Torso/Legs
-2020-10-16 | 527: Rimeguard γ+ | Helm/Mail/Vambraces/Coil/Graves
-2020-10-16 | 719: Rimeguard γ+ Layered | Head/Chest/Arms/Torso/Legs
---- | --- | ---
-2020-10-23 | 713: Duffel Penguin Layered | Head
-2020-10-16 | 516: Kadachi Layered Scarf | Head
-2020-10-16 | 714: Pearlspring Layered | Head
-2020-10-23 | 711: Sealed Dragon Cloth Layered | Head
-2020-10-16 | 425: Skull Scarf Layered | Head
-2020-10-16 | 712: Wyverian Ears Layered | Head
+Release Date | Name | Id | Slot(s)
+--- | --- | --- | ---
+2020-10-01 | Azure Age α+ | 526 | Hair/Haori/Sleeve/Obi/Geta
+2020-10-01 | Azure Age Layered | 716 | Head/Chest/Arms/Torso/Legs
+2020-10-01 | Azure Starlord Layered | 525 | Head/Chest/Arms/Torso/Legs
+2020-10-23 | Buff Body α+ Layered | 715 | Head/Chest/Arms/Torso/Legs
+2020-10-16 | Buff Body γ+ Layered | 722 | Head/Chest/Arms/Torso/Legs
+2020-10-23 | Claire+ Layered | 537 | Head/Chest/Arms/Torso/Legs
+2020-10-16 | Clockwork α+ Layered | 446 | Head/Chest/Arms/Torso/Legs
+2020-10-16 | Clockwork β+ Layered | 625 | Head/Chest/Arms/Torso/Legs
+2020-10-16 | Demonlord α+ | 500 | Hair/Cloak/Blackarm/Belt/Boots
+2020-10-16 | Demonlord Layered | 508 | Head/Chest/Arms/Torso/Legs
+2020-10-16 | Guildwork+ Layered | 692 | Head/Chest/Arms/Torso/Legs
+2020-10-16 | Guild Palace+ Layered | 675 | Head/Chest/Arms/Torso/Legs
+2020-10-16 | Leon+ Layered | 536 | Head/Chest/Arms/Torso/Legs
+2020-10-16 | Rimeguard γ+ | 527 | Helm/Mail/Vambraces/Coil/Graves
+2020-10-16 | Rimeguard γ+ Layered | 719 | Head/Chest/Arms/Torso/Legs
+--- | --- | --- | ---
+2020-10-23 | Duffel Penguin Layered | 713 | Head
+2020-10-16 | Kadachi Layered Scarf | 516 | Head
+2020-10-16 | Pearlspring Layered | 714 | Head
+2020-10-23 | Sealed Dragon Cloth Layered | 711 | Head
+2020-10-16 | Skull Scarf Layered | 425 | Head
+2020-10-16 | Wyverian Ears Layered | 712 | Head
 
 Charms
 ---
 
-Release Date | Id/Name
---- | ---
-2020-10-16 | 338: Earplugs Charm V
-2020-10-16 | 322: Master's Charm V
+Release Date | Name | Id
+--- | --- | ---
+2020-10-16 | Earplugs Charm V | 338
+2020-10-16 | Master's Charm V | 322
 
 Pendants
 ---
 
-Release Date | Id/Name
---- | ---
-2020-10-16 | 81: Arch-tempered Velkhana Shard
-2020-10-01 | 86: Azure Era Wind Chime
-2020-10-16 | 111: Frost Nightbat
-2020-10-16 | 109: Lantern Nightbat
-2020-10-16 | 112: Pixie Nightbat
-2020-10-16 | 110: Sylph Nightbat
-2020-10-16 | 63: Vampy Nightbat
-2020-10-16 | 126: Volt Nightbat
-2020-10-16 | 127: Wisp Nightbat
+Release Date | Name | Id
+--- | --- | ---
+2020-10-16 | Arch-tempered Velkhana Shard | 81
+2020-10-01 | Azure Era Wind Chime | 86
+2020-10-16 | Frost Nightbat | 111
+2020-10-16 | Lantern Nightbat | 109
+2020-10-16 | Pixie Nightbat | 112
+2020-10-16 | Sylph Nightbat | 110
+2020-10-16 | Vampy Nightbat | 63
+2020-10-16 | Volt Nightbat | 126
+2020-10-16 | Wisp Nightbat | 127
 
 Items
 ---
 
-Release Date | Id/Name
---- | ---
-2020-10-01 | 2719: Azure Era Seal
-2020-10-16 | 2728: Black Bandanna
-2020-10-23 | 2771: Brute Tigrex Ticket
-2020-10-16 | 2765: Buff Ticket+
-2020-10-16 | 2727: Fun Fright Ticket
-2020-10-01 | 2720: Large Azure Era Gem
-2020-10-16 | 2729: Scarf Ticket
-2020-10-16 | 2681: Velkhana Ticket
-2020-10-16 | 2739: VIP Fun Fright Ticket
-2020-10-16 | 2770: Zinogre Ticket
+Release Date | Name | Id
+--- | --- | ---
+2020-10-01 | Azure Era Seal | 2719
+2020-10-16 | Black Bandanna | 2728
+2020-10-23 | Brute Tigrex Ticket | 2771
+2020-10-16 | Buff Ticket+ | 2765
+2020-10-16 | Fun Fright Ticket | 2727
+2020-10-01 | Large Azure Era Gem | 2720
+2020-10-16 | Scarf Ticket | 2729
+2020-10-16 | Velkhana Ticket | 2681
+2020-10-16 | VIP Fun Fright Ticket | 2739
+2020-10-16 | Zinogre Ticket | 2770
