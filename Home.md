@@ -35,7 +35,7 @@ Type | File Name
 [[Default Item Lists]] (For New Game) | .itlist
 [[Endemic Size Definition]] (NOT Spawn Rules) | .ransz
 [[Equipment Store Unlock Data]] | .sed
-[[Gems]] | .sgpa
+[[Gems (Aka. Decorations, Jewels)\|Gems]] | .sgpa
 [[Guild Card Data]] (BG/Title/Pose/etc) | .gcod
 [[HH Music Skills/Notes]] | .msk
 [[HH Music Skills/Params]] | .mske
