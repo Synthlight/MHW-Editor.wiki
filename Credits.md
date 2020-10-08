@@ -8,7 +8,7 @@ If I've left someone out and you want your name here, let me know.
  - CrazyT, for the MHW research repo.<br>
  - creepycrops, for weapon param help.<br>
  - Dankest Maymay, for help identifying the correct order of evade/dodge in pl param.<br>
- - DoofDork, for your help with .diot, .dglt, and a bunch of templates.<br>
+ - DoofDork, for your help with .diot, .dglt, .itlot, and a bunch of templates.<br>
  - dtlnor, for your help with pl & skill param, a bunch of templates, wp param files, & .col translations.<br>
  - dudou, for weapon param help.<br>
  - Faith (ライトニング), & Bright Drive, for helping with the pl data, .col, and other stuff.<br>
@@ -130,11 +130,11 @@ File | Credit
 .swpn |
 .trdr | zappyjohn
 .trsr |
-.w00p | dtlnor
+.w00p | dtlnor / renkian
 .w01p | dtlnor
 .w02p | dtlnor / renkian
 .w03p | dtlnor / renkian / GraillLord
-.w04p | dtlnor / halfevil13
+.w04p | dtlnor / halfevil13 / renkian
 .w05p | dtlnor / dudou
 .w06p | dtlnor / renkian
 .w07p | dtlnor / renkian / dudou / creepycrops / ristora777
@@ -142,8 +142,8 @@ File | Credit
 .w09p | dtlnor / renkian / dudou
 .w10p | dtlnor / renkian / ristora777 / creepycrops
 .w11p | ライトニング (Faith) / dtlnor / renkian / skb5552
-.w12p | dltnor / skb5552
-.w13p | dltnor
+.w12p | dltnor / skb5552 / renkian
+.w13p | dltnor / renkian
 .wep_glan | Aeri
 .wep_saxe | Aeri
 .wep_wsd | Aeri
