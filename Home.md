@@ -58,6 +58,7 @@ Type | File Name
 [[Monster Difficulty Params]] | .dtt_dif
 [[Monster Parts Group]] | .dtt_epg
 [[Monster Random Size Params]] | .dtt_rsz
+[[Monster Soften Params]] | .dtt_msf
 [[Monster Stamina Params]] | .dtt_sta
 [[Motion Blend Data]] | .mbd
 [[Palico Armors]] | .oam_dat
