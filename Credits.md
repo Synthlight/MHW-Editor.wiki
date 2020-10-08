@@ -67,8 +67,9 @@ File | Credit
 .dtt_dif | DoofDork / Asterisk
 .dtt_eda | DoofDork
 .dtt_epg | DoofDork / Asterisk
-.dtt_rsz | DoofDork
+.dtt_msf | DoofDork
 .dtt_sta | DoofDork
+.dtt_rsz | DoofDork
 .ecp | dtlnor
 .em104exp |
 .em104glt | DoofDork
