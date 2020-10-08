@@ -5,6 +5,7 @@ If I've left someone out and you want your name here, let me know.
  - Aeri, you helped me a lot with the structs.<br>
  - Altraz1234, for identifying some clutch/stamina stuff in pl param.<br>
  - Asterisk, for lots of templates & structures.<br>
+ - bluu, for identifying Clutch Claw Boost in pl skill param.<br>
  - CrazyT, for the MHW research repo.<br>
  - creepycrops, for weapon param help.<br>
  - Dankest Maymay, for help identifying the correct order of evade/dodge in pl param.<br>
@@ -109,7 +110,7 @@ File | Credit
 .plip | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Asterisk
 .plit | zentol
 .plp | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Dankest Maymay / Altraz1234 / renkian / halfevil13
-.plsp | ライトニング (Faith) / dtlnor / FSWiki / Aeri
+.plsp | ライトニング (Faith) / dtlnor / FSWiki / Aeri / bluu
 .ranml | woshimj001
 .ransz | DoofDork
 .rem |
