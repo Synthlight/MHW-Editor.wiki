@@ -1,7 +1,9 @@
 File Extension | Status | In Editor
 --- | --- | ---
 [[.aeq]] | Mostly completed | **Yes**
+[.ccl](https://github.com/zStatykz/MHW_CCL_Template/blob/master/CCL_Template.bt) | Mostly completed (External Link) | No
 [[.col]] | Needs More Work | **Yes**
+[.ctc](https://github.com/zStatykz/MHW_CTC_Template/blob/master/CTC_Template.bt) | Mostly completed (External Link) | No
 [[.dtt_arg]] | **Fully Mapped** | **Yes**
 [[.dtt_clawc]] | **Fully Mapped** | **Yes**
 [[.dtt_cvc]] | Needs More Work | No
