@@ -24,6 +24,7 @@ If I've left someone out and you want your name here, let me know.
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
  - ristora777, for weapon param help.<br>
  - skb5552, for finding some shawed wp param tic stuff.<br>
+ - Schinkikami, for some GL stuff.
  - Stracker, for the loader, without which none of the edited files would work.<br>
  - woshimj001, for help with some files/templates, and chS translations.<br>
  - YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
@@ -139,14 +140,14 @@ File | Credit
 .w04p | dtlnor / halfevil13 / renkian
 .w05p | dtlnor / dudou
 .w06p | dtlnor / renkian
-.w07p | dtlnor / renkian / dudou / creepycrops / ristora777
+.w07p | dtlnor / renkian / dudou / creepycrops / ristora777 / Schinkikami
 .w08p | dtlnor / renkian
 .w09p | dtlnor / renkian / dudou
 .w10p | dtlnor / renkian / ristora777 / creepycrops
 .w11p | ライトニング (Faith) / dtlnor / renkian / skb5552
 .w12p | dltnor / skb5552 / renkian
 .w13p | dltnor / renkian
-.wep_glan | Aeri
+.wep_glan | Aeri / Schinkikami
 .wep_saxe | Aeri
 .wep_wsd | Aeri
 .wep_wsl | FSWiki / Aeri
