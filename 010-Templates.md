@@ -21,7 +21,7 @@ File Extension | Status | In Editor
 [[.epv3]] | Needs More Work | No
 [[.evam]] | Mostly completed | No
 [.evwp](https://github.com/zStatykz/MHW_EVWP_Template/blob/master/EVWP_Template.bt) | **Fully Mapped** (External Link) | No
-[[.fsm]] | Needs More Work | No
+[[.fsm]] | Needs More Work ([External python tool by Strackeror](https://github.com/Strackeror/MHW-Fsm)) | No
 [[.gmd]] | **Fully Mapped** | No
 [[.itlot]] | **Fully Mapped** | **Yes**
 [[.lmt]] | Mostly completed | No
