@@ -1,3 +1,5 @@
+### As of 2020-10-23, All time-gated content is unlocked. You do not need the plugin and can ignore this page.
+
 Certain items, usually those in event quests, are added to the game files before they are officially released.<br>
 If you acquire these items before their street date, you will just get "Incorrect value in save data" until the target date comes around.
 
