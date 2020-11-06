@@ -24,7 +24,7 @@ If I've left someone out and you want your name here, let me know.
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
  - ristora777, for weapon param help.<br>
  - skb5552, for finding some shawed wp param tic stuff.<br>
- - Schinkikami, for some GL stuff.
+ - Schinkikami, for some GL & Lance stuff.
  - Stracker, for the loader, without which none of the edited files would work.<br>
  - woshimj001, for help with some files/templates, and chS translations.<br>
  - YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
@@ -139,7 +139,7 @@ File | Credit
 .w03p | dtlnor / renkian / GraillLord
 .w04p | dtlnor / halfevil13 / renkian
 .w05p | dtlnor / dudou
-.w06p | dtlnor / renkian
+.w06p | dtlnor / renkian / Schinkikami
 .w07p | dtlnor / renkian / dudou / creepycrops / ristora777 / Schinkikami
 .w08p | dtlnor / renkian
 .w09p | dtlnor / renkian / dudou
