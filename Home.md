@@ -86,7 +86,7 @@ Type | File Name
 [[Small Monster Size Params]] | .em_ss
 [[Steam Reward List]] | .srl
 [[Upgrade Paths & Costs\|Crafting and Upgrades]] | .eq_cus
-[[Weapon Abilities]] | .wep_(wsd/wsl/glan/saxe)
+[[Weapon Abilities]] (Shell, Phial, Dual-Element, etc) | .wep_(wsd/wsl/glan/saxe)
 [[Weapon Data]] | .wp_dat/_g
 [[Weapon Layered Augments]] | .cus_otr, .cus_ou
 [[Weapon Params]] | .w{N}p
