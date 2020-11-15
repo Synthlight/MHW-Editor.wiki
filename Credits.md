@@ -23,6 +23,7 @@ If I've left someone out and you want your name here, let me know.
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
  - ristora777, for weapon param help.<br>
+ - rizukiryuu, for w12p, special scope stuff.<br>
  - skb5552, for finding some shawed wp param tic stuff.<br>
  - Schinkikami, for some GL & Lance stuff.
  - Stracker, for the loader, without which none of the edited files would work.<br>
@@ -145,7 +146,7 @@ File | Credit
 .w09p | dtlnor / renkian / dudou
 .w10p | dtlnor / renkian / ristora777 / creepycrops
 .w11p | ライトニング (Faith) / dtlnor / renkian / skb5552
-.w12p | dltnor / skb5552 / renkian
+.w12p | dltnor / skb5552 / renkian / rizukiryuu
 .w13p | dltnor / renkian
 .wep_glan | Aeri / Schinkikami
 .wep_saxe | Aeri
