@@ -19,6 +19,7 @@ If I've left someone out and you want your name here, let me know.
  - GraillLord, for finding some LS wp param values.<br>
  - halfevil13, for help with w04p, pl_param, odr, & col.<br>
  - Koushikin, for your help with .odr.<br>
+ - La Vie En Rose, for some 108p stuff.<br>
  - mhvuze, for WorldChunkTool.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
@@ -142,7 +143,7 @@ File | Credit
 .w05p | dtlnor / dudou
 .w06p | dtlnor / renkian / Schinkikami
 .w07p | dtlnor / renkian / dudou / creepycrops / ristora777 / Schinkikami
-.w08p | dtlnor / renkian
+.w08p | dtlnor / renkian / La Vie En Rose
 .w09p | dtlnor / renkian / dudou
 .w10p | dtlnor / renkian / ristora777 / creepycrops
 .w11p | ライトニング (Faith) / dtlnor / renkian / skb5552
