@@ -19,7 +19,7 @@ If I've left someone out and you want your name here, let me know.
  - GraillLord, for finding some LS wp param values.<br>
  - halfevil13, for help with w04p, pl_param, odr, & col.<br>
  - Koushikin, for your help with .odr.<br>
- - La Vie En Rose, for some 108p stuff.<br>
+ - La Vie En Rose, for some w08p stuff.<br>
  - mhvuze, for WorldChunkTool.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
