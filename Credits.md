@@ -28,6 +28,7 @@ If I've left someone out and you want your name here, let me know.
  - skb5552, for finding some shawed wp param tic stuff.<br>
  - Schinkikami, for some GL & Lance stuff.
  - Stracker, for the loader, without which none of the edited files would work.<br>
+ - Velindian, for identifying w03p stuff.
  - woshimj001, for help with some files/templates, and chS translations.<br>
  - YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
  - zappyjohn, for identifying some Argosy trading stuff.
@@ -138,7 +139,7 @@ File | Credit
 .w00p | dtlnor / renkian
 .w01p | dtlnor
 .w02p | dtlnor / renkian
-.w03p | dtlnor / renkian / GraillLord
+.w03p | dtlnor / renkian / GraillLord / Velindian
 .w04p | dtlnor / halfevil13 / renkian
 .w05p | dtlnor / dudou
 .w06p | dtlnor / renkian / Schinkikami
