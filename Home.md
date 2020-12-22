@@ -63,6 +63,7 @@ Type | File Name
 [[Motion Blend Data]] | .mbd
 [[Palico Armors]] | .oam_dat
 [[Palico Weapons]] | .owp_dat
+[[Palico Model Flags]] | .opst
 [[Pendant Data]] | .ch_dat
 [[Plant Fertilizer]] | .plfe
 [[Plant Item]] | .plit
