@@ -19,14 +19,15 @@ If I've left someone out and you want your name here, let me know.
  - GraillLord, for finding some LS wp param values.<br>
  - halfevil13, for help with w04p, pl_param, odr, & col.<br>
  - Koushikin, for your help with .odr.<br>
- - La Vie En Rose, for some w08p stuff.<br>
+ - La Vie En Rose, for some w08p stuff, and .mbd stuff.<br>
  - mhvuze, for WorldChunkTool.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
  - ristora777, for weapon param help.<br>
  - rizukiryuu, for w12p, special scope stuff.<br>
  - skb5552, for finding some shawed wp param tic stuff.<br>
- - Schinkikami, for some GL & Lance stuff.
+ - Schinkikami, for some GL & Lance stuff.<br>
+ - Silvris, for .opst template.<br>
  - Stracker, for the loader, without which none of the edited files would work.<br>
  - Velindian, for identifying w03p stuff.
  - woshimj001, for help with some files/templates, and chS translations.<br>
@@ -100,7 +101,7 @@ File | Credit
 .kire | FSWiki
 .lbm_base | FSWiki
 .lbm_skill | FSWiki
-.mbd | DoofDork / dtlnor
+.mbd | DoofDork / dtlnor / La Vie En Rose / Asterisk
 .mkex | FSWiki
 .mkit | FSWiki
 .msk | FSWiki
@@ -110,6 +111,7 @@ File | Credit
 .odr | Koushikin, halfevil13
 .owp_dat | FSWiki
 .oam_dat | FSWiki
+.opst | Silvris
 .plfe | zentol
 .plip | ライトニング (Faith) / dtlnor / Bright Drive / FSWiki / Asterisk
 .plit | zentol
