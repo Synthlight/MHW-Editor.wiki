@@ -6,6 +6,7 @@ If I've left someone out and you want your name here, let me know.
  - Altraz1234, for identifying some clutch/stamina stuff in pl param.<br>
  - Asterisk, for lots of templates & structures.<br>
  - bluu, for identifying Clutch Claw Boost in pl skill param.<br>
+ - cgx, for indentifying a lot of w{N}p stuff.<br>
  - CrazyT, for the MHW research repo.<br>
  - creepycrops, for weapon param help.<br>
  - Dankest Maymay, for help identifying the correct order of evade/dodge in pl param.<br>
@@ -140,20 +141,20 @@ File | Credit
 .swpn |
 .trdr | zappyjohn
 .trsr |
-.w00p | dtlnor / renkian
+.w00p | dtlnor / renkian / cgx
 .w01p | dtlnor
-.w02p | dtlnor / renkian
-.w03p | dtlnor / renkian / GraillLord / Velindian
-.w04p | dtlnor / halfevil13 / renkian
-.w05p | dtlnor / dudou
+.w02p | dtlnor / renkian / cgx
+.w03p | dtlnor / renkian / GraillLord / Velindian / cgx
+.w04p | dtlnor / halfevil13 / renkian / cgx
+.w05p | dtlnor / dudou / cgx
 .w06p | dtlnor / renkian / Schinkikami
 .w07p | dtlnor / renkian / dudou / creepycrops / ristora777 / Schinkikami
-.w08p | dtlnor / renkian / La Vie En Rose
-.w09p | dtlnor / renkian / dudou
-.w10p | dtlnor / renkian / ristora777 / creepycrops
-.w11p | ライトニング (Faith) / dtlnor / renkian / skb5552
-.w12p | dltnor / skb5552 / renkian / rizukiryuu
-.w13p | dltnor / renkian
+.w08p | dtlnor / renkian / La Vie En Rose / cgx
+.w09p | dtlnor / renkian / dudou / cgx
+.w10p | dtlnor / renkian / ristora777 / creepycrops / cgx
+.w11p | ライトニング (Faith) / dtlnor / renkian / skb5552 / cgx
+.w12p | dltnor / skb5552 / renkian / rizukiryuu / cgx
+.w13p | dltnor / renkian / cgx
 .wep_glan | Aeri / Schinkikami
 .wep_saxe | Aeri
 .wep_wsd | Aeri
