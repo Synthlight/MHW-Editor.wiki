@@ -9,6 +9,7 @@ If I've left someone out and you want your name here, let me know.
  - CrazyT, for the MHW research repo.<br>
  - creepycrops, for weapon param help.<br>
  - Dankest Maymay, for help identifying the correct order of evade/dodge in pl param.<br>
+ - Dave uRrr, for pointing out what CLGM & CLND stand for.<br>
  - DoofDork, for your help with .diot, .dglt, .itlot, and a bunch of templates.<br>
  - dtlnor, for your help with pl & skill param, a bunch of templates, wp param files, & .col translations.<br>
  - dudou, for weapon param help.<br>
@@ -21,6 +22,7 @@ If I've left someone out and you want your name here, let me know.
  - Koushikin, for your help with .odr.<br>
  - La Vie En Rose, for some w08p stuff, and .mbd stuff.<br>
  - mhvuze, for WorldChunkTool.<br>
+ - Milliath Spooner, for identifying index names in st109_2.itlot.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
  - ristora777, for weapon param help.<br>
@@ -61,7 +63,7 @@ File | Credit
 .asp |
 .bbtbl | FSWiki
 .ch_dat |
-.col | ライトニング (Faith) / dtlnor, halfevil13, woshimj001
+.col | ライトニング (Faith) / dtlnor / halfevil13 / woshimj001 / Dave uRrr
 .cus_otr |
 .cus_ou |
 .cus_pa |
@@ -96,7 +98,7 @@ File | Credit
 .gun_sd | Mutant
 .imk |
 .itlist |
-.itlot | DoofDork
+.itlot | DoofDork / Milliath Spooner
 .itm | FSWiki
 .kire | FSWiki
 .lbm_base | FSWiki
