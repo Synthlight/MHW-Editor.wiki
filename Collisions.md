@@ -4,6 +4,9 @@
 
 You can't add wounds to non-claw attacks. It's probably an exe-locked thing.
 
+Not all files are translated. The Japanese is literally in the col files, there's no English to pull from.<br>
+See [this](https://github.com/Synthlight/MHW-Editor/blob/master/CollisionTranslations/README.md) to add more translations.
+
 Damage
 ---
 
