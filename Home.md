@@ -110,11 +110,10 @@ To edit a file, you must first locate your chunk files and unchunk it. You can d
 [More info on extracting files.](#Extracting-Game-Files)
 
 **There are some simple things to note when attempting to edit files.**
-1. All alterations you make **requires** the latest version of [Stracker's Loader](https://www.nexusmods.com/monsterhunterworld/mods/1982) installed to function. 
-2. Back up your save file. Period. Making changes you don't fully understand can result in permanent changes to your save file, rendering it useless or permanently preventing you from having access to ingame features. It's best to do so before making changes and before every single MHW update.
-3. Making changes can cause certain features to stop functioning or functioning correctly. If this happens you can either revert your changes or delete your altered file and start over. I suggest you keep an unaltered copy of the unchunked file around, just in case.
-4. Using older files after a MHW update can and will cause issues with your game. They need to be replaced whenever a new version is added to the chunks.
-5. Use common sense when altering files. Consider how your changes might effect other players. If you're doing something that might ruin their experience, **DO NOT** use these changes in multiplayer. A majority of players do not want to see you one shot a monster.
+1. Back up your save file. Period. Making changes you don't fully understand can result in permanent changes to your save file, rendering it useless or permanently preventing you from having access to ingame features. It's best to do so before making changes and before every single MHW update.
+2. Making changes can cause certain features to stop functioning or functioning correctly. If this happens you can either revert your changes or delete your altered file and start over. I suggest you keep an unaltered copy of the unchunked file around, just in case.
+3. Using older files after a MHW update can and will cause issues with your game. They need to be replaced whenever a new version is added to the chunks.
+4. Use common sense when altering files. Consider how your changes might effect other players. If you're doing something that might ruin their experience, **DO NOT** use these changes in multiplayer. A majority of players do not want to see you one shot a monster.
 
 Extracting Game Files
 ---
