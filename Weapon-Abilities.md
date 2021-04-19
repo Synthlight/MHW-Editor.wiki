@@ -1,4 +1,4 @@
-### `Special Ability ID` from certain weapons is an index to an external file:
+### `Special Ability ID` from certain weapons ([[.wp_dat/_g|Weapon Data]]) is an index to an external file:
 
 [wep_glan.wep_glan](../blob/master/010%20Templates/wep_glan.bt)
 ---
