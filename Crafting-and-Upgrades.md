@@ -3,6 +3,11 @@
 
 ***
 
+Weapon Tree Position
+---
+
+This is actually controlled by the [[Weapon Data]] with the `Tree Id` & `Tree Position` columns. `Id` being which row, & `Position` being which column.
+
 Crafting KT Weapons
 ---
 
