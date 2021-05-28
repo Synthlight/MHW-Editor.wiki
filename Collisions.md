@@ -13,6 +13,10 @@ Damage
 Motion Values (MVs) are how much of your total raw is used for that specific attack. So a 0.7 MV is 70% of your total raw.<br>
 For .col files, the percentage is used directly so 70 == 70%.
 
+(The above is a simplification. This is how it actually works.)
+> Based on the actual way the game is coded, MV is just the base damage of an attack. It's the players "Attack" stat that is a % multiplier. This is consistent with cases were element damage can scale with Attack (such as HH dragon waves, and BG elemental ammo) and also to attacks in the game that don't scale with an Attack stat at all (monster damage, slinger projectiles, etc.).<br><br>
+-- MoonBunnie
+
 Hit-Lag
 ---
 Hit-Lag is the slowdown that occurs in the animation when you hit something.
