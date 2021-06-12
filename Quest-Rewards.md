@@ -1,4 +1,4 @@
-- ### [<quest id>.rem](../blob/master/010%20Templates/rem.bt)
+- ### [\<quest id\>.rem](../blob/master/010%20Templates/rem.bt)
 
 ***
 
