@@ -16,6 +16,10 @@
 
 ***
 
+`hm\wp\wp{num}\wp{num}_param.w{num}p`
+
+***
+
 Most of the fields are unknown. A large section of each weapon param files is shared amongst all of them. The rest of the files are weapon specific params.
 
 `Speed Rate` In `Action Params`: This refers to how fast it moves you in the air. It does NOT speed up moves in general.
