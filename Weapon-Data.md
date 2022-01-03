@@ -19,3 +19,8 @@ LBG | `lbg.wp_dat_g` | `shell_table.shl_tbl` (See [[Shell Table]])
 Long Sword | `tachi.wp_dat` |
 Switch Axe | `s_axe.wp_dat` | `wep_saxe.wep_saxe` (See [[Weapon Abilities]])
 Sword & Shield | `sword.wp_dat` |
+
+
+
+See also:
+- [[Sharpness]]
