@@ -24,3 +24,4 @@ Sword & Shield | `sword.wp_dat` |
 
 See also:
 - [[Sharpness]]
+- [[Weapon Params]]
