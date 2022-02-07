@@ -121,7 +121,11 @@ Extracting Game Files
 Where to get oo2core 7/8:<br>
 Warframe & Fallen Order both have it. Wherever you find it, here's known Good MD5s to verify against:
 
-Direct link to it from Warframe's servers: https://origin.warframe.com/origin/00000000/Tools/Oodle/x64/final/oo2core_8_win64.dll.3169B48A9A2086E53C4493C03579902C.lzma
+Direct link to it from Warframe's servers: http://content.warframe.com/Tools/Oodle/x64/final/oo2core_9_win64.dll.F2DB01967705B62AECEF3CD3E5A28E4D.lzma
+
+The file is distributed with Warframe's launcher, so if you install that (from their site, **NOT** Steam) you can pull it from the files. (Do **not** run the launcher, you don't need to DL the game, you just need the launcher installed as it's part of the launcher's files.)
+
+If you get oo2core_9, just rename it to oo2core_8; it'll work, even if MHWNoChunk complains about the hash.
 
 File/Source | MD5 | Notes
 --- | --- | ---
@@ -129,6 +133,7 @@ oo2core 8 (Fallen Order) | 9b7f9e3e4931b80257da5e1b626db43a
 oo2core 8 (Warframe [1]) | c1a0dd317543035221327d44f07c3d06 | `Warframe\Tools\Oodle\x64\final`
 oo2core 8 (Warframe [2]) | 224df07f2fc2bd829f3b221bb5ef1a31 | They updated the version it ships with.
 oo2core 8 (Warframe [3]) | 3169b48a9a2086e53c4493c03579902c | Another update.
+oo2core 9 (Warframe [4]) | f2db01967705b62aecef3cd3e5a28e4d | Just rename to oo2core_8.
 oo2core 7 (Unknown) | b486c6f46a3d802966d04911a619b2ed
 oo2core 7 (CoD MW (2019)) | 548800ca453904c9a892521a64d71f73 | May need to rename to oo2core_8.
 
