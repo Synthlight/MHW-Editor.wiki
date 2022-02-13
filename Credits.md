@@ -24,6 +24,7 @@ If I've left someone out and you want your name here, let me know.
  - La Vie En Rose, for some w08p stuff, and .mbd stuff.<br>
  - mhvuze, for WorldChunkTool.<br>
  - Milliath Spooner, for identifying index names in st109_2.itlot.<br>
+ - [E-F] MizUwUga, for identifying mantle/augment info in .aeq.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
  - ristora777, for weapon param help.<br>
@@ -57,7 +58,7 @@ For the ones from FreShu's wiki, I've listed them as FSWiki. I don't know exactl
 
 File | Credit
 --- | ---
-.aeq | 云落羽Loren
+.aeq | 云落羽Loren, [E-F] MizUwUga
 .am_dat | FSWiki
 .arm_up | chuanhsing
 .ask | Aeri
