@@ -2,7 +2,7 @@
 
 ***
 
-The values in the shell table are foreign keys referencing the rows in [[gunner_reload.gun_rd|Reload Mod Table]] (reload) & [[gunner_shoot.gun_sd|Recoil Mod Table]] (recoil).
+The index values in the shell table are foreign keys referencing the rows in [[gunner_reload.gun_rd|Reload Mod Table]] (reload) & [[gunner_shoot.gun_sd|Recoil Mod Table]] (recoil).
 
 ## M. Notation
 If the reload or recoil you're looking at contains an "M" followed by numbers. Those numbers specify how reload or recoil can be reduced by customizing your bowgun with bowgun mods.
