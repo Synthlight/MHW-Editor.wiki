@@ -67,7 +67,7 @@ File | Credit
 .ch_dat |
 .col | ライトニング (Faith) / dtlnor / halfevil13 / woshimj001 / Dave uRrr
 .cus_otr |
-.cus_ou |
+.cus_ou | Asterisk
 .cus_pa |
 .cus_par |
 .dglt | DoofDork
