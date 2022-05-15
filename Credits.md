@@ -19,6 +19,7 @@ If I've left someone out and you want your name here, let me know.
  - Freschu, for your original editor & your struct documentation made this so much easier to finish.<br>
  - FusionR (aka Fusion86), for Cirilla / .gmd template.<br>
  - GraillLord, for finding some LS wp param values.<br>
+ - hackperfecht, for help with item data.<br>
  - halfevil13, for help with w04p, pl_param, odr, & col.<br>
  - Koushikin, for your help with .odr.<br>
  - La Vie En Rose, for some w08p stuff, and .mbd stuff.<br>
@@ -101,7 +102,7 @@ File | Credit
 .imk |
 .itlist |
 .itlot | DoofDork / Milliath Spooner
-.itm | FSWiki
+.itm | FSWiki / hackperfecht
 .kire | FSWiki
 .lbm_base | FSWiki
 .lbm_skill | FSWiki
