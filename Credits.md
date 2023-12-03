@@ -16,6 +16,7 @@ If I've left someone out and you want your name here, let me know.
  - dudou, for weapon param help.<br>
  - Faith (ライトニング), & Bright Drive, for helping with the pl data, .col, and other stuff.<br>
  - fen, for help identifying item rank in eq_crt/cus.<br>
+ - Fexty, for a template for emi.<br>
  - Freschu, for your original editor & your struct documentation made this so much easier to finish.<br>
  - FusionR (aka Fusion86), for Cirilla / .gmd template.<br>
  - GraillLord, for finding some LS wp param values.<br>

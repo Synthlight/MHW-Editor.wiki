@@ -51,6 +51,7 @@ Type | File Name
 [[Mantle Params]] | .asp
 [[Melder Exchange]] | .mkex
 [[Melder Item]] | .mkit
+[[Monster Enemy Info]] | .emi
 [[Monster Rage Params]] | .dtt_agr
 [[Monster Clagger Params]] | .dtt_clawc
 [[Monster Common Params]] | .ecp
