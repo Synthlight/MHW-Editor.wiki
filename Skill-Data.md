@@ -15,6 +15,9 @@ And sometimes it's just a level number directly.
 The `Unlock Skills` denote which skill is needed to unlock that level. ("Secret" skill levels in-game.)<br>
 You can remove the unlock requirement thus granting you complete access to all the skill levels without needing the "Secret" skill.
 
+**If it's not in either skill file, it's HARD-CODED.** Meaning GLHF, you're on your own for trying to find it.<br>
+There's a remote possibility it's somewhere in the player param file (`pl_param.plp`), but the editor skips a lot of it so you'll have to hunt it down yourself assuming it's even in there to start with.
+
 Using Set Bonuses as Normal Skills
 ---
 
