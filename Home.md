@@ -35,6 +35,8 @@ Type | File Name
 [[Default Item Lists]] (For New Game) | .itlist
 [[Endemic Size Definition]] (NOT Spawn Rules) | .ransz
 [[Equipment Store Unlock Data]] | .sed
+[[Festival Schedule]] | .ysm
+[[Food Entries]] | .rfd
 [[Gems (Aka. Decorations, Jewels)\|Gems]] | .sgpa
 [[Guild Card Data]] (BG/Title/Pose/etc) | .gcod
 [[HH Music Skills/Notes]] | .msk
@@ -65,6 +67,7 @@ Type | File Name
 [[Palico Armors]] | .oam_dat
 [[Palico Weapons]] | .owp_dat
 [[Palico Model Flags]] | .opst
+[[Palico Skill Stuff]] | .cat_skill
 [[Pendant Data]] | .ch_dat
 [[Plant Fertilizer]] | .plfe
 [[Plant Item]] | .plit
