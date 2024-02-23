@@ -10,7 +10,7 @@ If I've left someone out and you want your name here, let me know.
  - CrazyT, for the MHW research repo.<br>
  - creepycrops, for weapon param help.<br>
  - Dankest Maymay, for help identifying the correct order of evade/dodge in pl param.<br>
- - Dave uRrr, for pointing out what CLGM & CLND stand for.<br>
+ - Dave uRrr, for pointing out what CLGM & CLND stand for, and the festival schedule template.<br>
  - DoofDork, for your help with .diot, .dglt, .itlot, and a bunch of templates.<br>
  - dtlnor, for your help with pl & skill param, a bunch of templates, wp param files, & .col translations.<br>
  - dudou, for weapon param help.<br>
@@ -26,6 +26,7 @@ If I've left someone out and you want your name here, let me know.
  - La Vie En Rose, for some w08p stuff, and .mbd stuff.<br>
  - mhvuze, for WorldChunkTool.<br>
  - Milliath Spooner, for identifying index names in st109_2.itlot.<br>
+ - TheMuuG, for .cat_skill and .rfd help.<br>
  - [E-F] MizUwUga, for identifying mantle/augment info in .aeq.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
@@ -36,6 +37,7 @@ If I've left someone out and you want your name here, let me know.
  - Silvris, for .opst template.<br>
  - Stracker, for the loader, without which none of the edited files would work.<br>
  - Velindian, for identifying w03p stuff.
+ - WhiteGoose, for identifying the correct column order in `.mkse`.<br>
  - woshimj001, for help with some files/templates, and chS translations.<br>
  - YuriYuriFlower, for the right order of "Slinger Up" fields.<br>
  - zappyjohn, for identifying some Argosy trading stuff.
@@ -66,6 +68,7 @@ File | Credit
 .ask | Aeri
 .asp |
 .bbtbl | FSWiki
+.cat_skill | TheMuuG
 .ch_dat |
 .col | ライトニング (Faith) / dtlnor / halfevil13 / woshimj001 / Dave uRrr
 .cus_otr |
@@ -111,7 +114,7 @@ File | Credit
 .mkex | FSWiki
 .mkit | FSWiki
 .msk | FSWiki
-.mske |
+.mske | WhiteGoose
 .new_lb | zentol
 .new_lbr |
 .odr | Koushikin, halfevil13
@@ -126,6 +129,7 @@ File | Credit
 .ranml | woshimj001
 .ransz | DoofDork
 .rem |
+.rfd | TheMuuG
 .rfur |
 .rod_inse |
 .sed |
@@ -164,3 +168,4 @@ File | Credit
 .wep_wsl | FSWiki / Aeri
 .wp_dat | FSWiki / Aeri
 .wp_dat_g | FSWiki / Aeri
+.ysm | Dave uRrr
