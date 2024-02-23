@@ -30,6 +30,7 @@ Type | File Name
 [[Coatings]] | .bbtbl
 [[Collisions]] | .col
 [[Crafting Material Costs\|Crafting and Upgrades]] | .eq_crt
+[[Daily Skill Stuff]] | .cat_skill
 [[Decoration Grade Lottery]] | .dglt
 [[Decoration Lottery]] | .diot
 [[Default Item Lists]] (For New Game) | .itlist
@@ -67,7 +68,6 @@ Type | File Name
 [[Palico Armors]] | .oam_dat
 [[Palico Weapons]] | .owp_dat
 [[Palico Model Flags]] | .opst
-[[Palico Skill Stuff]] | .cat_skill
 [[Pendant Data]] | .ch_dat
 [[Plant Fertilizer]] | .plfe
 [[Plant Item]] | .plit
