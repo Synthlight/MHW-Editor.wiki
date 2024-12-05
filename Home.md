@@ -36,6 +36,7 @@ Type | File Name
 [[Default Item Lists]] (For New Game) | .itlist
 [[Endemic Size Definition]] (NOT Spawn Rules) | .ransz
 [[Equipment Store Unlock Data]] | .sed
+[[Equip Color]] | .evsc
 [[Festival Schedule]] | .ysm
 [[Food Entries]] | .rfd
 [[Gems (Aka. Decorations, Jewels)\|Gems]] | .sgpa

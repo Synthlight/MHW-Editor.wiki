@@ -99,6 +99,7 @@ File | Credit
 .em_ss | DoofDork
 .eq_crt | zentol, fen
 .eq_cus | zentol, fen
+.evsc |
 .gcod |
 .gmd | FSWiki / FusionR (Fusion86)
 .gun_rd | Mutant
