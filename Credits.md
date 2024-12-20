@@ -28,6 +28,7 @@ If I've left someone out and you want your name here, let me know.
  - Milliath Spooner, for identifying index names in st109_2.itlot.<br>
  - TheMuuG, for .cat_skill and .rfd help.<br>
  - [E-F] MizUwUga, for identifying mantle/augment info in .aeq.<br>
+ - MandL27, for itm stuff.<br>
  - Mutant, for all your work on the shell table, gunner files, & M notation.<br>
  - renkian, for a few offsets in pl param & lots of help with weapon params.<br>
  - ristora777, for weapon param help.<br>
@@ -107,7 +108,7 @@ File | Credit
 .imk |
 .itlist |
 .itlot | DoofDork / Milliath Spooner
-.itm | FSWiki / hackperfecht
+.itm | FSWiki / hackperfecht / MandL27
 .kire | FSWiki
 .lbm_base | FSWiki
 .lbm_skill | FSWiki
