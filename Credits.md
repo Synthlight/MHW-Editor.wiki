@@ -98,6 +98,7 @@ File | Credit
 .em117iot | DoofDork
 .emst |
 .em_ss | DoofDork
+.ex_rem | Leavannite
 .eq_crt | zentol, fen
 .eq_cus | zentol, fen
 .evsc |

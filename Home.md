@@ -91,6 +91,7 @@ Type | File Name
 [[Skill Params]] (More Skill Parameters) | .plsp
 [[Small Monster Size Params]] | .em_ss
 [[Steam Reward List]] | .srl
+[[Tailraider Stuff]] | .ex_map, .ex_rem
 [[Upgrade Paths & Costs\|Crafting and Upgrades]] | .eq_cus
 [[Weapon Abilities]] (Shell, Phial, Dual-Element, etc) | .wep_(wsd/wsl/glan/saxe)
 [[Weapon Data]] | .wp_dat/_g
